@@ -1,12 +1,12 @@
-## Current progress (2026-11-25)
+## Current progress (2026-11-30)
 
 One-sentence answer: *read early, said late — the bottleneck is the late writing step, not reading.*
 
 | Item | Current version | Link |
 |---|---|---|
-| **Stage 1–13 deck (HTML, 184 slides; summary chapter = slides 133–161)** | **v77** (2026-11-25) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
-| Main PPT (pptx, 192 slides; same order as the HTML deck) | v23b | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
-| Main speaker script (184 pages, EN/ZH) | v71 | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
+| **Stage 1–13 deck (HTML, 194 slides; summary chapter = slides 133–163, organised by the model's internal mechanism; all stages integrated)** | **v78** (2026-11-30) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
+| Main PPT (pptx, 202 slides; same order as the HTML deck) | v23c | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
+| Main speaker script (194 pages, EN/ZH) | v72 | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
 | Leader deck (68 slides) | v17o | [preview](https://claude.ai/artifact/JwGbLB7mxszqDu1cTPWQdx) · download page |
 | Hypothesis → experiment → conclusion tree | final (2026-11-24) | [tree doc](https://claude.ai/artifact/TAHNtUL42juc24YN7bCYoh) |
 | Latest locked pre-registration | addendum 34 (H1 format-lock supplement; locked, not yet run) + deviations note D34-1 | `experiment_files/391_groups/config/` |
@@ -25,7 +25,7 @@ All links are private claude.ai artifacts; ask the owner for access.
 
 > **Current documents (Stages 1–13 and the post-defence work, kept up to date):**
 > - **Report:** [Stage 1–13 experiment report](https://claude.ai/artifact/QB335qoaBWvSdFyfvc2bSe) (v30, 2026-11-08: batch 1 complete, groups C / D completed, Stage 8 premises and new limitations)
-> - **Slides:** talk deck in Google Slides (link at the top) and [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx) (86 slides, 2026-11-13); current HTML deck: [Stage 1–13 deck](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) (v77, 2026-11-25; see the top of this page)
+> - **Slides:** talk deck in Google Slides (link at the top) and [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx) (86 slides, 2026-11-13); current HTML deck: [Stage 1–13 deck](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) (v78, 2026-11-30; see the top of this page)
 > - **Methods handbook:** [Stage 1–13 methods handbook](https://claude.ai/artifact/W7r7xVte3eaNcbo8D8cybo) (2026-11-08 c)
 > - **Downloads (PDF / pptx):** [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta)
 >
