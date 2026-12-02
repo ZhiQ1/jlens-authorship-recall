@@ -1,0 +1,78 @@
+{
+ "T1": {
+  "D_auth": 0.36607933536930704,
+  "ci": [
+   0.2759543049094398,
+   0.47280819661318624
+  ],
+  "p": 0.0005,
+  "p_holm": 0.0015,
+  "D_coauthor": -0.01868576111652792,
+  "ci_coauthor": [
+   -0.12248710805583717,
+   0.08614450259944592
+  ],
+  "precondition": true,
+  "verdict": "author-level transfer beyond topic: the late MLPs write this paper's first author from another paper of the same author"
+ },
+ "T2": {
+  "D_fict": 0.4835006967692434,
+  "ci": [
+   0.41892378248567064,
+   0.5465534765316669
+  ],
+  "p": 0.0005,
+  "p_holm": 0.0015,
+  "share_fict_over_M": 0.7354052670432724,
+  "share_ci": [
+   0.6537327064011013,
+   0.8165304971395263
+  ],
+  "verdict": "a meaning-only key makes the late MLPs supply part of the authors \u2014 most of what the true run supplies"
+ },
+ "T3": {
+  "C": 0.2843793065292415,
+  "C_ci": [
+   0.23805353379806718,
+   0.33152094996441905
+  ],
+  "D_62": 0.03097451805465523,
+  "ci": [
+   -0.0006865224846072562,
+   0.063940565979163
+  ],
+  "p": 0.057,
+  "p_holm": 0.057,
+  "parts": {
+   "L62\u2013L63 MLPs": {
+    "est": 0.03097451805465523,
+    "ci": [
+     -0.0006865224846072562,
+     0.063940565979163
+    ]
+   },
+   "late attention (all MLPs frozen)": {
+    "est": 0.012893693677019119,
+    "ci": [
+     0.0018327083408727865,
+     0.024693607949444824
+    ]
+   },
+   "direct residual path": {
+    "est": 0.24051109479756713,
+    "ci": [
+     0.1931572816067333,
+     0.2857461960252041
+    ]
+   }
+  },
+  "attn_removed_MLPs_free": {
+   "est": 0.04494909368710154,
+   "ci": [
+    0.024443674793459876,
+    0.06703430630647023
+   ]
+  },
+  "verdict": "main path: direct residual path"
+ }
+}

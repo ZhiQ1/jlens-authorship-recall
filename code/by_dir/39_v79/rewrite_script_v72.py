@@ -1,0 +1,193 @@
+"""2026-11-30 coordinator: rewrite the spoken (A) blocks of the new v78 pages so they read as a real talk script
+(user: 讲稿要有讲稿的样子). P134, P160, P187, P188–P194 replaced; the added 'Stages' lines on P133, P135–P141 rewritten.
+Numbers only as printed on the slides. 【】 notes untouched (asserted)."""
+import re, shutil
+W = '/home/zhang.zhiqi2/jlens_work/'
+f = W + 'script_stage1_13_v72.md'
+shutil.copy(f, W + '38_v78/script_v72_agent_draft.md')
+sc = open(f).read(); n0 = re.findall(r'【[^】]*】', sc)
+
+def pairs(*ps): return '\n'.join(x for p in ps for x in p) + '\n'
+NEW = {
+134: pairs(
+("Before we walk through the mechanism step by step, I want to show you that nothing we did along the way got lost.",
+ "在一步一步讲机制之前，我想先让您看到，我们一路做过的东西都没有丢。"),
+("Each row is a stage of the project, and each column is one step inside the model, from the phenomenon on the left to the writing step on the right.",
+ "每一行是项目的一个阶段，每一列是模型内部的一步，最左边是现象，最右边是写名字那一步。"),
+("The early small-sample stages mostly sit in the first column: they found that the true title helps, plus 9.3 points in the pilot and plus 5.18 on two hundred fresh papers, and the full cohort confirmed it.",
+ "早期的小样本阶段主要落在第一列：它们发现真标题有帮助，先导实验里多 9.3 个百分点，200 篇新论文上多 5.18，全队列确认了这一点。"),
+("But one early belief did not survive: that recognised papers are already ahead in the middle layers. That cell is crossed out, and the arrow goes to Stage 10, where the gap shows up only at the output.",
+ "但有一个早期的看法没站住：认得的论文在中间层就已经领先。那一格划掉了，箭头指向 Stage 10，在那里差距只在输出端才出现。"),
+("The orange cells are what the small samples taught us about method: one paper could carry seventy-one percent of an average, and a lens that fits well can still rank authors badly.",
+ "橙色的格子是小样本教给我们的方法教训：一篇论文就能撑起 71% 的平均值，lens 拟合得好也可能把作者排得很差。"),
+("Everything from Stage 10 on fills the columns to the right, and that is where the mechanism is actually decided.",
+ "Stage 10 以后的结果填满了右边几列，机制本身就是在那里定下来的。"),
+("So every stage has a place in one mechanism. Let me start with the phenomenon itself.",
+ "所以每个阶段都能放进同一个机制里。下面先从现象本身讲起。")),
+160: pairs(
+("Before I connect the experiments back to the story, one honest page: what the small samples got right, and what the full cohort changed.",
+ "在把实验和故事对上之前，先老实交代一页：小样本哪些说对了，全队列又改了什么。"),
+("Two things held up: the true title really helps, and the lens really adds nothing over the plain readout.",
+ "有两点站住了：真标题确实有帮助；lens 和普通读出相比确实没有多出东西。"),
+("Two things were refined. The key layer is no longer layer 56, which we had picked after looking many times: the title is read by layer 52, and the name is written at 57 to 61.",
+ "有两点被修正了。关键层不再是第 56 层——那是我们看了很多次才挑出来的：标题在第 52 层读完，名字在第 57 到 61 层写出。"),
+("And the gap on the later name pieces turned out to be initials versus full given names.",
+ "名字后半段的差距，原来是首字母和完整名字的区别。"),
+("One thing was overturned: in Stage 8, the recognised-versus-not gap disappeared once we removed ten of a hundred pairs. It rested on a few papers.",
+ "有一点被推翻了：在 Stage 8 里，去掉一百对里的十对，认得和认不得之间的差距就没了。它只靠少数几篇论文撑着。"),
+("The two small charts show why: one paper made up seventy-one percent of a mean, and the pair contrast fell from plus five to minus 0.4 points.",
+ "下面两张小图正说明了原因：一篇论文占了平均值的 71%，配对差距从加 5 掉到负 0.4 个百分点。"),
+("That is why everything after Stage 9 uses all 9,108 papers, rules fixed in advance, and every layer reported.",
+ "这就是为什么 Stage 9 以后全部改用 9,108 篇论文、事先锁定规则、每一层都报告。"),
+("So the small samples asked the right questions, and the full cohort answered them. Next, which experiments build each sentence of the story.",
+ "所以小样本提出了对的问题，全队列给出了答案。下一页看故事的每一句由哪些实验支撑。")),
+187: pairs(
+("If you want to see how the project actually unfolded in time, this is the one page for it.",
+ "如果您想看项目在时间上是怎么推进的，就是这一页。"),
+("The first phase, Stages 1 to 9, worked with twenty to two hundred papers: it found the title effect and taught us what to watch for.",
+ "第一阶段是 Stage 1 到 9，用 20 到 200 篇论文：发现了标题效应，也让我们知道该防什么。"),
+("The turning point is the orange line: with so few papers we could not tell a small effect from no effect in a given layer, so we changed the design.",
+ "转折点是中间那行橙色的字：论文这么少，在某一层里分不清是效应小还是根本没有效应，所以我们改了设计。"),
+("From Stage 10 on, every analysis uses all 9,108 papers, every author token and every layer; then come interventions on 1,186 papers, and locked tests with the rule written down first.",
+ "从 Stage 10 开始，所有分析都用全部 9,108 篇、每个作者 token、每一层；之后是 1,186 篇上的干预实验，以及先写好规则再跑的锁定检验。"),
+("The story itself I tell by mechanism, not by date; this page is only for the question of how we got there.",
+ "故事本身我按机制讲，不按时间讲；这一页只用来回答“你们是怎么走到这里的”。")),
+188: pairs(
+("If you ask what backs up the first point, recognised but not said, these are the four numbers I would show.",
+ "如果您问第一点“认得但说不出”凭什么，我会拿出这四个数。"),
+("First, the gap between recognised and other papers: above zero means recognised papers rank the true author higher. It is 0.207 at the output, on all 9,108 papers, compared within citation bins.",
+ "第一，认得和认不得之间的差距：大于零就表示认得的论文把真作者排得更靠前。在输出端是 0.207，全部 9,108 篇，在同一引用量区间里比较。"),
+("Second, exposure: a paper needs about 40 citations to be recognised half the time, but about 11,000 to be written half the time. We only claim the ratio is above one; 276 is an estimate.",
+ "第二，曝光量：一篇论文大约 40 次引用就有一半机会被认出，但要被写出来要大约 11,000 次。我们只主张这个比值大于 1，276 倍只是估计。"),
+("Third, it is not just easy names: a name that is easy to guess without any title explains only about 19 percent of the gap, and papers with no author written show the same picture.",
+ "第三，这不只是名字好猜：不给标题也能猜中的名字只解释了差距的约 19%，一个作者都没写出的论文也是同样的结果。"),
+("From the early stages, the title effect was confirmed; the idea that recognised papers are ahead in the middle layers was overturned.",
+ "早期阶段里，标题效应得到确认；认得的论文在中间层就领先这个说法被推翻了。"),
+("What this card does not show: that recognising means the knowledge is stored, or what happens inside the multiple-choice prompt. We never measured that.",
+ "这张卡不能说明的是：认得出就代表知识存着，以及选择题 prompt 里面发生了什么。这个我们没测过。")),
+189: pairs(
+("For layers 0 to 4, the honest answer is that we cannot separate meaning from paper identity there, and that is itself a finding about our tests.",
+ "第 0 到 4 层，老实说我们分不开意思和论文身份，这本身就是关于我们检验方法的一个结论。"),
+("The same title under two questions gives a cosine of 0.9976 at layer 4; a value this close to one means the state is basically the same.",
+ "同一个标题放在两个问题下，第 4 层的余弦是 0.9976；这么接近 1，说明状态基本一样。"),
+("Finding the paper again across questions scores a perfect 1.000, but so does BERT, which knows no papers, and so do the bare word embeddings.",
+ "跨问题把论文找回来得满分 1.000，但完全不认识论文的 BERT 也是满分，只用词嵌入也是。"),
+("We first read this as support for identity, and the ceiling audit overturned that: identical words simply give identical states.",
+ "我们起初把它读成支持论文身份，天花板审计推翻了这个读法：字一样，状态就一样。"),
+("What it gives us is a baseline: every later test has to beat layer 4 to count as more than the words.",
+ "它给我们的是一条基线：后面每项检验都必须超过第 4 层，才算超出了字面。")),
+190: pairs(
+("For layers 4 to 24 there are two things: the colon before the answer follows the question, and one small paper-specific signal appears at layer 8.",
+ "第 4 到 24 层有两点：答案前的冒号跟着问题走；第 8 层出现一个很小的论文特异信号。"),
+("When we change the question, the colon state moves 4.7 times more than when we change the paper, so it is tracking what is being asked.",
+ "换问题时，冒号的状态变化是换论文时的 4.7 倍，所以它记的是问的是什么。"),
+("At layer 8, the first author's surname can be decoded beyond a topic-matched partner, plus 0.046, on six thousand new papers. This is a small locked effect, not strong evidence, and about half of the raw signal is topic.",
+ "第 8 层，第一作者的姓能比主题匹配的对照多解码出 0.046，在六千篇新论文上。这是一个小的锁定效应，不是强证据，原始信号里约一半来自主题。"),
+("What we no longer claim is that the answer format is fixed at layer 56: that test was distorted by cutting the attention sink, so the format layer is still open.",
+ "我们不再主张的是答案格式在第 56 层固定：那个检验被切掉注意力锚点扭曲了，所以格式在哪一层定下来还没有答案。"),
+("So early on the model reads what is being asked, and only a trace of which paper it is.",
+ "所以早期模型读到的是“问的是什么”，关于“是哪篇论文”只有一点痕迹。")),
+191: pairs(
+("Layers 24 to 40 are where the title is read, and the key question is: does the model read this exact paper, or what the title means?",
+ "第 24 到 40 层是读标题的地方，关键问题是：模型读到的是这篇具体的论文，还是标题的意思？"),
+("We wrote a made-up title with the same meaning but no real paper behind it; a share near one would mean meaning is enough. It recovers 0.751 of the true-title advantage.",
+ "我们写了一个意思相同、但背后没有真论文的编造标题；这个比例接近 1，就说明意思就够了。它找回了真标题优势的 0.751。"),
+("The real title adds a little more, plus 0.106, and that extra sits on the rare, specific words: blacking them out costs 0.162, common words only 0.027.",
+ "真标题还多一点，加 0.106，这一点落在稀有的具体用词上：把它们涂掉损失 0.162，常见词只损失 0.027。"),
+("And when we split the variance, identity beyond the text explains about zero.",
+ "方差分解的结果是，超出文字之外的身份部分几乎为零。"),
+("So paper identity as a general code is not supported; there is one small locked exception, the layer-8 surname signal.",
+ "所以一般意义上的论文身份不成立；只有一个小的锁定例外，就是第 8 层的姓氏信号。"),
+("One caveat: made-up titles are slightly more likely to the model, so the extra is not purely wording.",
+ "要注意的是：编造标题对模型来说略微更“顺”，所以多出来的那一点不完全是用词。")),
+192: pairs(
+("For layers 40 to 52 the evidence is causal, and it is the strongest part of the story.",
+ "第 40 到 52 层的证据是因果性的，也是整个故事里最扎实的部分。"),
+("We copy the true-title states into a run with a false title; one means the true-title advantage is fully restored. By layer 48 it is 0.821, by layer 52 it is 0.995, and it holds for all five false titles.",
+ "我们把真标题运行的状态复制进假标题的运行；等于 1 表示真标题的优势完全恢复。第 48 层是 0.821，第 52 层是 0.995，五个假标题结果都一样。"),
+("The other direction agrees: blocking the title from layer 52 on costs at most 0.05.",
+ "反方向也一致：从第 52 层起把标题挡住，损失最多 0.05。"),
+("Position by position, the information lands on the name positions, rising from 0.176 at layer 40 to 0.835 at layer 52.",
+ "逐个位置看，信息落在名字的位置上，从第 40 层的 0.176 升到第 52 层的 0.835。"),
+("And it is not one pipe: cutting any single layer loses at most 1.25 percent, so the route runs over several layers in parallel.",
+ "而且不是一根管子：任意切掉一层最多损失 1.25%，所以路线是多层并行的。"),
+("The early guess that layer 56 is the key layer was refined: the reading is done by 52. What this does not show is which single layer matters most, because a one-layer cut is only a lower bound.",
+ "早期“第 56 层是关键层”的猜测被修正了：读取在第 52 层就完成了。这里不能说明的是哪一层最重要，因为切一层只是下限。")),
+193: pairs(
+("Once the information arrives, is the author already there? Yes, but not yet as words.",
+ "信息到了以后，作者是不是已经在那里？在，但还不是词的形式。"),
+("A lens reads hidden states as vocabulary; above zero would mean it sees the author. At layer 48 it gives minus 0.058, so it does not.",
+ "lens 是把隐藏状态翻译成词表来读；大于零才说明它看到了作者。在第 48 层它给出负 0.058，所以看不到。"),
+("A trained probe on the same name tokens, on the same scale, sees more: plus 0.062 over the lens at layer 48, a small but locked effect.",
+ "在同样的名字 token、同样的尺度上，训练出来的 probe 看到的更多：在第 48 层比 lens 多 0.062，效应小，但是锁定检验的结果。"),
+("This goes back to the early lesson from Stage 3: a lens that fits well is not a lens that ranks authors well.",
+ "这可以追溯到 Stage 3 的早期教训：拟合得好的 lens 不一定能把作者排好。"),
+("Injecting the author direction raises correct surnames from 2.5 to 9.7 percent, but mostly as a write channel: another author's direction writes that author too.",
+ "注入作者方向能把写对姓的比例从 2.5% 提高到 9.7%，但主要是一个“写入通道”：换成别的作者的方向，也会把那个作者写出来。"),
+("So I would not say the model holds the author and simply fails to use it; this evidence is correlational and the effect is small.",
+ "所以我不会说模型存着作者只是没用上；这是相关性的证据，而且效应小。")),
+194: pairs(
+("The last step is writing, and this is where recognised-but-unsaid papers fail.",
+ "最后一步是写出，认得却说不出的论文就卡在这里。"),
+("Removing the MLPs at layers 57 to 61 hurts more than removing attention, by 0.040 on average, and each MLP layer removes eleven to fourteen percent of the signal. So the late MLPs write the name.",
+ "拿掉第 57 到 61 层的 MLP 比拿掉注意力伤害更大，平均多 0.040，每一层 MLP 拿掉信号的 11% 到 14%。所以是后期的 MLP 在写名字。"),
+("Pushing harder does not help: strengthening the signal that has already arrived moves correct writing only from 2.5 to 2.8 percent.",
+ "用力推也没用：加强已经到达的信号，写对的比例只从 2.5% 变到 2.8%。"),
+("But giving the first initial does: correct writing in recognised papers rises from 4.0 to 15.2 percent. The first token is the bottleneck.",
+ "但给出首字母就有用：认得的论文写对的比例从 4.0% 升到 15.2%。第一个 token 就是瓶颈。"),
+("In about one paper in eight, the true name rises after layer 56 and then falls again; that is a clue of late suppression, not a settled result.",
+ "大约八篇里有一篇，真名在第 56 层之后先升后降；这是后期压制的线索，不是定论。"),
+("What remains open is which MLP units write the name, and whether those MLPs hold this paper's authors. That is the next experiment.",
+ "还没有答案的是：具体是哪些 MLP 单元在写名字，以及这些 MLP 里有没有这篇论文的作者。这是下一个实验要回答的。")),
+}
+def page_bounds(p):
+    m = re.search(r'\n## P' + str(p) + r' · [^\n]*\n', sc); i = m.start(); j = sc.find('\n## ', m.end()); j = len(sc) if j < 0 else j; return i, j
+for p, body in NEW.items():
+    i, j = page_bounds(p); pg = sc[i:j]
+    a = pg.index('**要说的话（一句英文一句中文）**\n') + len('**要说的话（一句英文一句中文）**\n'); b = pg.index('\n**备查', a)
+    pg = pg[:a] + body + pg[b:]
+    sc = sc[:i] + pg + sc[j:]
+
+REPL = {
+133: (["Under the map, a new strip names the stages behind it: the small samples of Stages 1 to 9 set up the questions, and Stages 10 to 13 plus the later locked tests put each finding on one step.",
+       "地图下面新加了一条，写出它背后的阶段：Stage 1 到 9 的小样本提出了问题，Stage 10 到 13 和后面的锁定检验把每个发现放到其中一步。",
+       "Next, one matrix of which stage feeds which step, then the phenomenon itself, then the same map six times, one stage lit at a time.",
+       "接下来先用一张矩阵看每个阶段支撑哪一步，再看现象本身，然后把同一张图看六遍，每次只点亮一段。"],
+      ["Under the map there is now one line on where all this comes from: the early small samples raised the questions, and the full cohort and the later tests settled them, step by step.",
+       "图下面现在多了一行，说明这些结论从哪里来：早期的小样本提出了问题，全队列和后面的检验把它们一步一步定了下来。",
+       "Next, one table that shows which stage supports which step, then the phenomenon, and then this map six more times, one step at a time.",
+       "接下来先用一张表看每个阶段支撑哪一步，再看现象，然后把这张图再看六遍，每次讲一步。"]),
+135: (["This step also rests on the early stages: the title effect seen in Stage 7.3 and Stage 8 was confirmed on the full cohort, while the early gap between recognised and other papers rested on a few pairs and was overturned.",
+       "这一步也来自早期阶段：Stage 7.3 和 Stage 8 看到的标题效应在全队列上得到确认；而早期“认得 vs 认不得”的差距只靠少数几对撑着，被推翻了。"],
+      ["This is also where the early work pays off: the title effect we first saw in Stages 7.3 and 8 held up on the full cohort, while the early gap between recognised and other papers rested on a few pairs and did not.",
+       "早期的工作在这里也用上了：我们在 Stage 7.3 和 8 第一次看到的标题效应，在全队列上站住了；而早期认得和认不得之间的差距只靠少数几对撑着，没有站住。"]),
+136: (["No early stage reached these layers; the Stage 13 change-the-question test was first read as evidence for identity, and the ceiling audit overturned that.",
+       "早期阶段没有测到这几层；Stage 13 的换问题检验起初被读成支持论文身份，天花板审计把它推翻了。"],
+      ["None of the early stages looked at these layers; and our own first reading of the Stage 13 test, as evidence for identity, was overturned by the ceiling audit.",
+       "早期阶段都没有看过这几层；我们自己起初把 Stage 13 的检验读成支持论文身份，也被天花板审计推翻了。"]),
+137: (["This step rests on Stage 11's probe at the title and Stage 13's colon test, plus the layer-8 surname test confirmed on about six thousand new papers; the old claim that the format is fixed at layer 56 was overturned.",
+       "这一步来自 Stage 11 标题位置的 probe 和 Stage 13 的冒号检验，再加上在约六千篇新论文上确认的第 8 层姓氏检验；“格式在第 56 层固定”这个旧说法被推翻了。"],
+      ["The evidence here comes from Stage 11's probe at the title, Stage 13's colon test, and the layer-8 surname test repeated on about six thousand new papers; our older claim that the format is fixed at layer 56 did not survive.",
+       "这一步的证据来自 Stage 11 在标题位置的 probe、Stage 13 的冒号检验，以及在约六千篇新论文上重做的第 8 层姓氏检验；我们以前说“格式在第 56 层固定”，这个说法没有站住。"]),
+138: (["No small-sample test could separate meaning from identity; this step splits the title effect that Stage 10 confirmed, and the general paper-identity reading was overturned.",
+       "小样本阶段没有能分开意思和身份的检验；这一步拆开的是 Stage 10 确认的标题效应，“一般意义上的论文身份”这种读法被推翻了。"],
+      ["The small samples could not separate meaning from identity at all; this step takes the title effect that Stage 10 confirmed and splits it into meaning and specific words.",
+       "小样本阶段根本分不开意思和身份；这一步拿 Stage 10 确认的标题效应，把它拆成意思和具体用词两部分。"]),
+139: (["This step also rests on Stage 11 and Stage 12; treating layer 56 as the key layer, picked after repeated looks in the small samples, is a method lesson, and the one-route idea was overturned.",
+       "这一步也来自 Stage 11 和 Stage 12；小样本阶段反复看过之后把第 56 层当成关键层，是一条方法教训；“只有一条路线”的想法被推翻了。"],
+      ["Stages 11 and 12 carry this step, and it corrects an early habit: in the small samples we called layer 56 the key layer after looking many times, but the reading is already finished by 52, and over more than one route.",
+       "这一步靠的是 Stage 11 和 12；它也纠正了早期的一个习惯：小样本阶段我们看了很多次才把第 56 层叫作关键层，其实读取在第 52 层就完成了，而且不止一条路线。"]),
+140: (["The lens results go back to Stages 3, 7.4, 8 and 9: a good lens fit is not a good author ranking, and the missing lens gain was confirmed on the full cohort.",
+       "lens 的结果可以追溯到 Stage 3、7.4、8 和 9：lens 拟合得好不等于作者排得准，lens 没有增益这一点在全队列上得到确认。"],
+      ["The lens story goes back a long way: from Stage 3 on, a lens that fits well did not rank authors well, and the full cohort confirmed that lenses add nothing here.",
+       "lens 这条线其实很早就有了：从 Stage 3 起，拟合得好的 lens 就排不好作者，全队列也确认了 lens 在这里没有增益。"]),
+141: (["This step also rests on Stages 6 and 7.1, whose 'gap on the rest of the name' was superseded by initials versus full given names, and on Stages 10 and 11.",
+       "这一步也来自 Stage 6 和 7.1，它们“差距在名字后半段”的说法被“首字母 vs 完整的名”取代；还来自 Stage 10 和 11。"],
+      ["The early Stages 6 and 7.1 saw the gap on the later name pieces; the full cohort explained it as initials versus full given names, and Stages 10 and 11 time the writing itself.",
+       "早期 Stage 6 和 7.1 看到差距落在名字后半段；全队列把它解释成首字母和完整名字的区别，Stage 10 和 11 则给出了写名字的时间。"]),
+}
+for p, (old, new) in REPL.items():
+    i, j = page_bounds(p); pg = sc[i:j]; o = '\n'.join(old); assert pg.count(o) == 1, p
+    pg = pg.replace(o, '\n'.join(new)); sc = sc[:i] + pg + sc[j:]
+assert re.findall(r'【[^】]*】', sc) == n0
+open(f, 'w').write(sc); print('ok', len(NEW), 'pages rewritten,', len(REPL), 'pages polished; 【】', len(n0))

@@ -1,15 +1,17 @@
-## Current progress (2026-11-30)
+## Current progress (2026-12-02)
 
 One-sentence answer: *read early, said late — the bottleneck is the late writing step, not reading.*
 
+New (2026-12-02): the late MLPs do not just write out what has arrived: they use the title's meaning as the key (a same-meaning made-up title makes them supply about 74% of what the true title does), and what they add carries author-level information (another paper by the same first author transfers, clearly more than a same-topic paper); the state carries another ~28%, mostly along the direct residual path to the output. In the multiple-choice prompt the answer letter becomes readable at L50–L52 ("intermediate"; the locked rule literally gives L48, but that point is +0.0005, 1/40 of δ = 0.02) — the same time the title is read in the open prompt; names are written only at L57–L61. Caveats: both maps from the state fit poorly; the same-author donor may be recalled with its own author list; "recognised" is defined by the same multiple-choice output.
+
 | Item | Current version | Link |
 |---|---|---|
-| **Stage 1–13 deck (HTML, 194 slides; summary chapter = slides 133–163, organised by the model's internal mechanism; all stages integrated)** | **v78** (2026-11-30) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
-| Main PPT (pptx, 202 slides; same order as the HTML deck) | v23c | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
-| Main speaker script (194 pages, EN/ZH) | v72 | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
+| **Stage 1–13 deck (HTML, 200 slides; summary chapter = slides 133–169, organised by the model's internal mechanism; gap ① (late MLPs) and gap ② (inside the multiple-choice prompt) on slides 160–165)** | **v79** (2026-12-02) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
+| Main PPT (pptx, 208 slides; same order as the HTML deck) | v23d (on the cluster; download page still carries v23c) | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
+| Main speaker script (200 pages, EN/ZH) | v74 | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
 | Leader deck (68 slides) | v17o | [preview](https://claude.ai/artifact/JwGbLB7mxszqDu1cTPWQdx) · download page |
 | Hypothesis → experiment → conclusion tree | final (2026-11-24) | [tree doc](https://claude.ai/artifact/TAHNtUL42juc24YN7bCYoh) |
-| Latest locked pre-registration | addendum 34 (H1 format-lock supplement; locked, not yet run) + deviations note D34-1 | `experiment_files/391_groups/config/` |
+| Latest locked pre-registrations | addenda 35–37 (gap ①: what the late MLPs add; run) and addendum 38 (gap ②: inside the multiple-choice prompt; run) + deviation note D38-1; addendum 34 (H1 format-lock supplement) locked, not yet run | `experiment_files/391_groups/config/` |
 
 All links are private claude.ai artifacts; ask the owner for access.
 
@@ -25,7 +27,7 @@ All links are private claude.ai artifacts; ask the owner for access.
 
 > **Current documents (Stages 1–13 and the post-defence work, kept up to date):**
 > - **Report:** [Stage 1–13 experiment report](https://claude.ai/artifact/QB335qoaBWvSdFyfvc2bSe) (v30, 2026-11-08: batch 1 complete, groups C / D completed, Stage 8 premises and new limitations)
-> - **Slides:** talk deck in Google Slides (link at the top) and [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx) (86 slides, 2026-11-13); current HTML deck: [Stage 1–13 deck](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) (v78, 2026-11-30; see the top of this page)
+> - **Slides:** talk deck in Google Slides (link at the top) and [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx) (86 slides, 2026-11-13); current HTML deck: [Stage 1–13 deck](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) (v79, 2026-12-02; see the top of this page)
 > - **Methods handbook:** [Stage 1–13 methods handbook](https://claude.ai/artifact/W7r7xVte3eaNcbo8D8cybo) (2026-11-08 c)
 > - **Downloads (PDF / pptx):** [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta)
 >
