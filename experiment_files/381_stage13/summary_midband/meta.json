@@ -1,0 +1,67 @@
+{
+ "created": "2026-12-03T02:45:16",
+ "script_sha256": "20b42e2b4daee74fc9683e6c0bd60a37a18bcadfcde2770043641f207dec4add",
+ "rules_sha256": "a378b7b0dd88ea082e17181229f7d4437b47015c8c9bdf3a29038d571b9921d1",
+ "files": [
+  "shard_000.npz",
+  "shard_001.npz",
+  "shard_002.npz",
+  "shard_003.npz",
+  "shard_004.npz",
+  "shard_005.npz",
+  "shard_006.npz",
+  "shard_007.npz",
+  "shard_008.npz",
+  "shard_009.npz",
+  "shard_010.npz",
+  "shard_011.npz",
+  "shard_012.npz",
+  "shard_013.npz",
+  "shard_014.npz",
+  "shard_015.npz",
+  "shard_016.npz",
+  "shard_017.npz",
+  "shard_018.npz",
+  "shard_019.npz",
+  "shard_020.npz",
+  "shard_021.npz",
+  "shard_022.npz",
+  "shard_023.npz"
+ ],
+ "n": 600,
+ "n_target": 300,
+ "n_control": 300,
+ "nb": 2000,
+ "seed": 43,
+ "base_vocab": {
+  "name": 0.17530939084453645,
+  "initial": 0.00552518972235592,
+  "format": 0.05688703690272897,
+  "other": 0.7622783825303786
+ },
+ "base_random": {
+  "name": 0.11679999999999993,
+  "initial": 0.0015,
+  "format": 0.005500000000000002,
+  "other": 0.8761999999999994
+ },
+ "checks": {
+  "C3_group_eq_tight": true,
+  "C2_nonfinite": 0,
+  "C4_sizes": {
+   "N_P0": 874,
+   "N_PS": 2392,
+   "name_token_set": 4352,
+   "vocab_rows": 151936,
+   "valid_rows": 151669
+  },
+  "C1": {
+   "share_ok": 0.9555982905982906,
+   "max_absdiff": 0.9343338012695312,
+   "median_absdiff": 0.04525613784790039,
+   "mean_abs_value": 23.909683231074904,
+   "threshold": "|diff| <= 0.05 + 0.02|value| on >= 0.95 of rows"
+  }
+ },
+ "runtime_s": 411
+}

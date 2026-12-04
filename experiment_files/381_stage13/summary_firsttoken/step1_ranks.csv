@@ -1,0 +1,127 @@
+set,metric,group,n,median,median_ci,q25,q25_ci,q75,q75_ci,top1,top1_ci,top3,top3_ci,top10,top10_ci
+true / all target vs control,rank_full,target,4621,12.0,"[12, 13]",4.0,"[4, 5]",34.0,"[31, 36]",0.08374810647046094,"[0.076, 0.092]",0.20493399697035275,"[0.193, 0.218]",0.4548798961263796,"[0.441, 0.470]"
+true / all target vs control,rank_full,control,2220,15.0,"[14, 16]",5.0,"[5, 6]",51.0,"[44, 62]",0.07252252252252252,"[0.062, 0.084]",0.17027027027027028,"[0.155, 0.186]",0.4072072072072072,"[0.386, 0.430]"
+true / all target vs control,rank_full,T-C within bin top1,10,0.016393970476419096,"[0.001, 0.031]",,,,,,,,,,
+true / all target vs control,rank_full,T-C within bin top3,10,0.04341566264347625,"[0.021, 0.066]",,,,,,,,,,
+true / all target vs control,rank_full,T-C within bin top10,10,0.06238843827934992,"[0.032, 0.092]",,,,,,,,,,
+true / all target vs control,rank_full,T-C within bin mean log10 rank,10,-0.15507661901510314,"[-0.203, -0.109]",,,,,,,,,,
+true / all target vs control,rankC,target,4621,12.0,"[11, 12]",4.0,"[4, 4]",30.0,"[28, 32]",0.08742696386063623,"[0.080, 0.096]",0.20991127461588402,"[0.198, 0.222]",0.47111014931832934,"[0.457, 0.485]"
+true / all target vs control,rankC,control,2220,15.0,"[13, 16]",5.0,"[5, 6]",46.0,"[39, 56]",0.07342342342342342,"[0.063, 0.084]",0.1725225225225225,"[0.158, 0.188]",0.4112612612612613,"[0.390, 0.434]"
+true / all target vs control,rankC,T-C within bin top1,10,0.016579276991509434,"[0.001, 0.032]",,,,,,,,,,
+true / all target vs control,rankC,T-C within bin top3,10,0.04389478234007516,"[0.022, 0.066]",,,,,,,,,,
+true / all target vs control,rankC,T-C within bin top10,10,0.07169687421706004,"[0.042, 0.102]",,,,,,,,,,
+true / all target vs control,rankC,T-C within bin mean log10 rank,10,-0.1514562402154309,"[-0.197, -0.108]",,,,,,,,,,
+true / all target vs control,rankCN,target,4337,10.0,"[9, 10]",4.0,"[3, 4]",21.0,"[21, 23]",0.10053032049804012,"[0.092, 0.110]",0.23656905695181002,"[0.224, 0.250]",0.5236338482822227,"[0.509, 0.538]"
+true / all target vs control,rankCN,control,2051,12.0,"[11, 13]",5.0,"[4, 5]",28.0,"[25, 31]",0.07996099463676255,"[0.069, 0.092]",0.1901511457825451,"[0.174, 0.207]",0.4583130180399805,"[0.437, 0.482]"
+true / all target vs control,rankCN,T-C within bin top1,10,0.021024246960469714,"[0.004, 0.037]",,,,,,,,,,
+true / all target vs control,rankCN,T-C within bin top3,10,0.05132054220485784,"[0.027, 0.075]",,,,,,,,,,
+true / all target vs control,rankCN,T-C within bin top10,10,0.07673322600731065,"[0.047, 0.108]",,,,,,,,,,
+true / all target vs control,rankCN,T-C within bin mean log10 rank,10,-0.12861323850626874,"[-0.166, -0.091]",,,,,,,,,,
+true / all target vs control / gold = initial,rankC,target,3693,8.0,"[8, 9]",4.0,"[3, 4]",18.0,"[17, 19]",0.10208502572434336,"[0.093, 0.112]",0.24911995667479014,"[0.236, 0.264]",0.5643108583807203,"[0.549, 0.580]"
+true / all target vs control / gold = initial,rankC,control,1633,9.0,"[9, 10]",4.0,"[3, 4]",19.0,"[18, 20]",0.09920391916717697,"[0.085, 0.114]",0.2314758113900796,"[0.212, 0.251]",0.545009185548071,"[0.520, 0.570]"
+true / all target vs control / gold = initial,rankC,T-C within bin top1,10,0.00881631066147965,"[-0.012, 0.029]",,,,,,,,,,
+true / all target vs control / gold = initial,rankC,T-C within bin top3,10,0.03184375245752089,"[0.004, 0.061]",,,,,,,,,,
+true / all target vs control / gold = initial,rankC,T-C within bin top10,10,0.040156479490538244,"[0.007, 0.076]",,,,,,,,,,
+true / all target vs control / gold = initial,rankC,T-C within bin mean log10 rank,10,-0.045956509013586146,"[-0.079, -0.013]",,,,,,,,,,
+true / all target vs control / gold = given-name token,rankC,target,928,110.0,"[94, 128.05]",36.0,"[30, 42]",328.0,"[278, 390]",0.029094827586206896,"[0.019, 0.040]",0.05387931034482758,"[0.040, 0.069]",0.10021551724137931,"[0.081, 0.120]"
+true / all target vs control / gold = given-name token,rankC,control,587,159.0,"[134, 192]",61.0,"[50, 70]",449.0,"[377, 514]",0.0017035775127768314,"[0.000, 0.006]",0.008517887563884156,"[0.002, 0.017]",0.039182282793867124,"[0.024, 0.055]"
+true / all target vs control / gold = given-name token,rankC,T-C within bin top1,9,0.017473995888197678,"[0.006, 0.030]",,,,,,,,,,
+true / all target vs control / gold = given-name token,rankC,T-C within bin top3,9,0.028706951903736084,"[0.010, 0.046]",,,,,,,,,,
+true / all target vs control / gold = given-name token,rankC,T-C within bin top10,9,0.043435683369581216,"[0.016, 0.070]",,,,,,,,,,
+true / all target vs control / gold = given-name token,rankC,T-C within bin mean log10 rank,9,-0.16075996003968174,"[-0.235, -0.083]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rank_full,target,4104,13.0,"[12, 13]",5.0,"[4, 5]",34.0,"[31, 37]",0.08016569200779727,"[0.072, 0.088]",0.19541910331384016,"[0.184, 0.208]",0.44639376218323584,"[0.432, 0.461]"
+true / R0 groups A vs B (first author unwritten),rank_full,control,2183,15.0,"[14, 16]",5.0,"[5, 6]",52.0,"[44, 63]",0.07237746220797069,"[0.062, 0.083]",0.17040769583142465,"[0.156, 0.186]",0.407695831424645,"[0.386, 0.430]"
+true / R0 groups A vs B (first author unwritten),rank_full,T-C within bin top1,10,0.015851278338533947,"[0.000, 0.031]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rank_full,T-C within bin top3,10,0.03897662428737677,"[0.017, 0.061]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rank_full,T-C within bin top10,10,0.056636823275516265,"[0.028, 0.087]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rank_full,T-C within bin mean log10 rank,10,-0.14919096174995708,"[-0.197, -0.102]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankC,target,4104,12.0,"[11, 12]",4.0,"[4, 5]",30.0,"[28, 33]",0.08260233918128655,"[0.075, 0.091]",0.199317738791423,"[0.188, 0.212]",0.4605263157894737,"[0.446, 0.476]"
+true / R0 groups A vs B (first author unwritten),rankC,control,2183,14.0,"[13, 16]",5.0,"[5, 6]",46.0,"[39, 56]",0.07329363261566652,"[0.063, 0.084]",0.17269812185066422,"[0.157, 0.189]",0.4113605130554283,"[0.389, 0.434]"
+true / R0 groups A vs B (first author unwritten),rankC,T-C within bin top1,10,0.015852829894955033,"[0.000, 0.031]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankC,T-C within bin top3,10,0.03854955556483009,"[0.016, 0.061]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankC,T-C within bin top10,10,0.06564137820536449,"[0.036, 0.097]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankC,T-C within bin mean log10 rank,10,-0.14525639050723027,"[-0.191, -0.101]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankCN,target,3837,10.0,"[9, 11]",4.0,"[4, 4]",22.0,"[21, 23]",0.09486578055772739,"[0.086, 0.104]",0.2254365389627313,"[0.212, 0.239]",0.5136825645035183,"[0.499, 0.530]"
+true / R0 groups A vs B (first author unwritten),rankCN,control,2014,12.0,"[11, 13]",5.0,"[4, 5]",28.0,"[25, 31]",0.07994041708043693,"[0.069, 0.092]",0.1906653426017875,"[0.174, 0.207]",0.45928500496524327,"[0.437, 0.483]"
+true / R0 groups A vs B (first author unwritten),rankCN,T-C within bin top1,10,0.020040414189436053,"[0.003, 0.036]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankCN,T-C within bin top3,10,0.04602799497881037,"[0.021, 0.070]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankCN,T-C within bin top10,10,0.07107856099172166,"[0.041, 0.102]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten),rankCN,T-C within bin mean log10 rank,10,-0.12266031758418557,"[-0.160, -0.085]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = initial,rankC,target,3275,9.0,"[8, 9]",4.0,"[3, 4]",18.0,"[17, 19]",0.09740458015267175,"[0.088, 0.107]",0.2384732824427481,"[0.224, 0.253]",0.5554198473282442,"[0.539, 0.572]"
+true / R0 groups A vs B (first author unwritten) / gold = initial,rankC,control,1613,9.0,"[9, 10]",4.0,"[3, 4]",19.0,"[18, 20]",0.09857408555486671,"[0.085, 0.113]",0.2306261624302542,"[0.212, 0.251]",0.5424674519528828,"[0.517, 0.568]"
+true / R0 groups A vs B (first author unwritten) / gold = initial,rankC,T-C within bin top1,10,0.008373789653486742,"[-0.012, 0.029]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = initial,rankC,T-C within bin top3,10,0.02681836131242987,"[-0.002, 0.056]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = initial,rankC,T-C within bin top10,10,0.03633720625903117,"[0.002, 0.072]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = initial,rankC,T-C within bin mean log10 rank,10,-0.04267883106606088,"[-0.076, -0.010]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = given-name token,rankC,target,829,120.0,"[104, 139]",39.0,"[34, 48]",345.0,"[286, 402]",0.024125452352231604,"[0.014, 0.035]",0.04463208685162847,"[0.031, 0.059]",0.0856453558504222,"[0.068, 0.104]"
+true / R0 groups A vs B (first author unwritten) / gold = given-name token,rankC,control,570,164.0,"[140, 203]",64.0,"[51, 72]",459.0,"[392, 539]",0.0017543859649122807,"[0.000, 0.006]",0.008771929824561403,"[0.002, 0.017]",0.04035087719298246,"[0.025, 0.056]"
+true / R0 groups A vs B (first author unwritten) / gold = given-name token,rankC,T-C within bin top1,9,0.01781288501025774,"[0.006, 0.030]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = given-name token,rankC,T-C within bin top3,9,0.024612572629829195,"[0.006, 0.042]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = given-name token,rankC,T-C within bin top10,9,0.03362715992255254,"[0.006, 0.060]",,,,,,,,,,
+true / R0 groups A vs B (first author unwritten) / gold = given-name token,rankC,T-C within bin mean log10 rank,9,-0.15112252842932397,"[-0.224, -0.074]",,,,,,,,,,
+true / 600 sample,rank_full,target,300,11.0,"[8, 13]",4.0,"[3, 5]",35.0,"[25, 47]",0.09,"[0.057, 0.123]",0.20666666666666667,"[0.161, 0.253]",0.4866666666666667,"[0.431, 0.541]"
+true / 600 sample,rank_full,control,300,16.0,"[13, 20]",7.0,"[5, 8.025]",63.0,"[38, 92]",0.06,"[0.033, 0.088]",0.14666666666666667,"[0.108, 0.186]",0.37666666666666665,"[0.324, 0.431]"
+true / 600 sample,rank_full,T-C within bin top1,10,0.03,"[-0.017, 0.070]",,,,,,,,,,
+true / 600 sample,rank_full,T-C within bin top3,10,0.06,"[-0.000, 0.122]",,,,,,,,,,
+true / 600 sample,rank_full,T-C within bin top10,10,0.11,"[0.034, 0.191]",,,,,,,,,,
+true / 600 sample,rank_full,T-C within bin mean log10 rank,10,-0.1606337106437678,"[-0.292, -0.028]",,,,,,,,,,
+true / 600 sample,rankC,target,300,10.0,"[8, 12]",4.0,"[3, 5]",31.0,"[23, 46]",0.09,"[0.057, 0.123]",0.20666666666666667,"[0.161, 0.253]",0.5,"[0.443, 0.555]"
+true / 600 sample,rankC,control,300,16.0,"[13, 19]",7.0,"[5, 8]",59.0,"[36, 86]",0.06,"[0.033, 0.088]",0.15,"[0.110, 0.189]",0.38,"[0.326, 0.435]"
+true / 600 sample,rankC,T-C within bin top1,10,0.03,"[-0.017, 0.070]",,,,,,,,,,
+true / 600 sample,rankC,T-C within bin top3,10,0.056666666666666664,"[-0.004, 0.118]",,,,,,,,,,
+true / 600 sample,rankC,T-C within bin top10,10,0.12,"[0.043, 0.199]",,,,,,,,,,
+true / 600 sample,rankC,T-C within bin mean log10 rank,10,-0.16958192736939556,"[-0.291, -0.049]",,,,,,,,,,
+true / 600 sample,rankCN,target,279,9.0,"[8, 10]",4.0,"[3, 5]",21.0,"[18, 27]",0.0967741935483871,"[0.060, 0.133]",0.2222222222222222,"[0.174, 0.271]",0.5591397849462365,"[0.500, 0.616]"
+true / 600 sample,rankCN,control,281,14.0,"[11, 15]",6.0,"[4, 8]",32.0,"[24, 43]",0.06405693950177936,"[0.035, 0.094]",0.16725978647686832,"[0.124, 0.210]",0.4199288256227758,"[0.359, 0.481]"
+true / 600 sample,rankCN,T-C within bin top1,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample,rankCN,T-C within bin top3,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample,rankCN,T-C within bin top10,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample,rankCN,T-C within bin mean log10 rank,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = initial,rankC,target,236,7.0,"[6, 8.025]",3.0,"[3, 4]",15.0,"[13, 18]",0.1059322033898305,"[0.066, 0.145]",0.25,"[0.193, 0.305]",0.6186440677966102,"[0.558, 0.679]"
+true / 600 sample / gold = initial,rankC,control,219,10.0,"[9, 12]",4.0,"[3, 6]",20.0,"[17, 23]",0.0821917808219178,"[0.046, 0.121]",0.2054794520547945,"[0.153, 0.259]",0.5068493150684932,"[0.441, 0.574]"
+true / 600 sample / gold = initial,rankC,T-C within bin top1,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = initial,rankC,T-C within bin top3,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = initial,rankC,T-C within bin top10,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = initial,rankC,T-C within bin mean log10 rank,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = given-name token,rankC,target,64,148.0,"[103, 191]",53.0,"[29, 103]",327.0,"[191, 672]",0.03125,"[0.000, 0.080]",0.046875,"[0.000, 0.107]",0.0625,"[0.014, 0.131]"
+true / 600 sample / gold = given-name token,rankC,control,81,203.0,"[109, 251]",71.0,"[44, 100]",426.0,"[301, 499]",0.0,"[0.000, 0.000]",0.0,"[0.000, 0.000]",0.037037037037037035,"[0.000, 0.083]"
+true / 600 sample / gold = given-name token,rankC,T-C within bin top1,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = given-name token,rankC,T-C within bin top3,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = given-name token,rankC,T-C within bin top10,0,,"[nan, nan]",,,,,,,,,,
+true / 600 sample / gold = given-name token,rankC,T-C within bin mean log10 rank,0,,"[nan, nan]",,,,,,,,,,
+delete / all target vs control,rank_full,target,4621,12.0,"[11, 13]",5.0,"[5, 5]",29.0,"[27, 31]",0.08353170309456827,"[0.075, 0.092]",0.17918199523912573,"[0.168, 0.191]",0.46396883791387145,"[0.449, 0.478]"
+delete / all target vs control,rank_full,control,2220,15.0,"[13, 16]",6.0,"[5, 6]",49.0,"[35, 64]",0.07162162162162163,"[0.061, 0.083]",0.15495495495495495,"[0.140, 0.170]",0.41846846846846847,"[0.396, 0.442]"
+delete / all target vs control,rank_full,T-C within bin top1,10,0.016953239553280035,"[0.002, 0.033]",,,,,,,,,,
+delete / all target vs control,rank_full,T-C within bin top3,10,0.029794518132462526,"[0.008, 0.052]",,,,,,,,,,
+delete / all target vs control,rank_full,T-C within bin top10,10,0.03328770292378056,"[0.004, 0.064]",,,,,,,,,,
+delete / all target vs control,rank_full,T-C within bin mean log10 rank,10,-0.10750475939414857,"[-0.164, -0.053]",,,,,,,,,,
+delete / all target vs control,rankC,target,4621,12.0,"[11, 13]",5.0,"[5, 5]",29.0,"[27, 31]",0.08353170309456827,"[0.075, 0.092]",0.17918199523912573,"[0.168, 0.191]",0.46461804804154944,"[0.450, 0.479]"
+delete / all target vs control,rankC,control,2220,15.0,"[13, 16]",6.0,"[5, 6]",46.0,"[35, 63]",0.07162162162162163,"[0.061, 0.083]",0.15495495495495495,"[0.140, 0.170]",0.4189189189189189,"[0.396, 0.442]"
+delete / all target vs control,rankC,T-C within bin top1,10,0.016953239553280035,"[0.002, 0.033]",,,,,,,,,,
+delete / all target vs control,rankC,T-C within bin top3,10,0.029794518132462526,"[0.008, 0.052]",,,,,,,,,,
+delete / all target vs control,rankC,T-C within bin top10,10,0.03346651011782779,"[0.004, 0.064]",,,,,,,,,,
+delete / all target vs control,rankC,T-C within bin mean log10 rank,10,-0.10315498868425287,"[-0.157, -0.051]",,,,,,,,,,
+delete / all target vs control,rankCN,target,4337,11.0,"[10, 11]",5.0,"[5, 5]",24.0,"[22, 25]",0.08900161401890708,"[0.080, 0.098]",0.19091537929444316,"[0.179, 0.204]",0.49596495273230345,"[0.480, 0.512]"
+delete / all target vs control,rankCN,control,2051,13.0,"[11, 13]",5.0,"[5, 6]",29.0,"[26, 32]",0.07752315943442223,"[0.066, 0.090]",0.1682106289614822,"[0.152, 0.185]",0.45490004875670403,"[0.431, 0.479]"
+delete / all target vs control,rankCN,T-C within bin top1,10,0.01783815336837211,"[0.002, 0.035]",,,,,,,,,,
+delete / all target vs control,rankCN,T-C within bin top3,10,0.030462816655679088,"[0.007, 0.054]",,,,,,,,,,
+delete / all target vs control,rankCN,T-C within bin top10,10,0.031845197606118605,"[0.001, 0.064]",,,,,,,,,,
+delete / all target vs control,rankCN,T-C within bin mean log10 rank,10,-0.08613167049280514,"[-0.128, -0.044]",,,,,,,,,,
+false_0 / all target vs control,rank_full,target,4621,18.0,"[17, 19]",7.0,"[6, 7]",59.0,"[52, 65]",0.04154944817139147,"[0.036, 0.048]",0.131356849166847,"[0.122, 0.141]",0.35230469595325686,"[0.339, 0.366]"
+false_0 / all target vs control,rank_full,control,2220,17.0,"[16, 19]",6.0,"[6, 7]",71.0,"[59, 89]",0.05405405405405406,"[0.045, 0.063]",0.1463963963963964,"[0.132, 0.161]",0.35135135135135137,"[0.331, 0.371]"
+false_0 / all target vs control,rank_full,T-C within bin top1,10,-0.005513645498133684,"[-0.018, 0.007]",,,,,,,,,,
+false_0 / all target vs control,rank_full,T-C within bin top3,10,0.0019459195870380414,"[-0.019, 0.022]",,,,,,,,,,
+false_0 / all target vs control,rank_full,T-C within bin top10,10,0.03070694080633851,"[0.003, 0.059]",,,,,,,,,,
+false_0 / all target vs control,rank_full,T-C within bin mean log10 rank,10,-0.05240171741186159,"[-0.107, 0.002]",,,,,,,,,,
+false_0 / all target vs control,rankC,target,4621,17.0,"[16, 17]",7.0,"[6, 7]",51.0,"[46, 56]",0.042847868426747454,"[0.037, 0.049]",0.1350357065570223,"[0.126, 0.145]",0.3659381086344947,"[0.352, 0.380]"
+false_0 / all target vs control,rankC,control,2220,17.0,"[16, 18]",6.0,"[6, 7]",64.0,"[54, 78]",0.05405405405405406,"[0.045, 0.063]",0.15,"[0.136, 0.165]",0.359009009009009,"[0.339, 0.379]"
+false_0 / all target vs control,rankC,T-C within bin top1,10,-0.004656309298124821,"[-0.017, 0.008]",,,,,,,,,,
+false_0 / all target vs control,rankC,T-C within bin top3,10,0.00019430526964084563,"[-0.020, 0.020]",,,,,,,,,,
+false_0 / all target vs control,rankC,T-C within bin top10,10,0.03073372387714808,"[0.003, 0.059]",,,,,,,,,,
+false_0 / all target vs control,rankC,T-C within bin mean log10 rank,10,-0.050211340583775216,"[-0.100, -0.002]",,,,,,,,,,
+false_0 / all target vs control,rankCN,target,4337,14.0,"[13, 14]",6.0,"[5, 6]",32.0,"[29, 34]",0.048420567212358774,"[0.042, 0.055]",0.15194835139497348,"[0.142, 0.163]",0.4150334332487895,"[0.401, 0.430]"
+false_0 / all target vs control,rankCN,control,2051,14.0,"[13, 15]",6.0,"[5, 6]",34.0,"[30, 39]",0.061921014139444175,"[0.052, 0.072]",0.1643100926377377,"[0.149, 0.180]",0.40273037542662116,"[0.381, 0.424]"
+false_0 / all target vs control,rankCN,T-C within bin top1,10,-0.0058055700157372955,"[-0.020, 0.008]",,,,,,,,,,
+false_0 / all target vs control,rankCN,T-C within bin top3,10,0.0036120290206043287,"[-0.019, 0.025]",,,,,,,,,,
+false_0 / all target vs control,rankCN,T-C within bin top10,10,0.03646043325718267,"[0.008, 0.066]",,,,,,,,,,
+false_0 / all target vs control,rankCN,T-C within bin mean log10 rank,10,-0.03823976085560138,"[-0.076, 0.000]",,,,,,,,,,

@@ -1,0 +1,27 @@
+type,group,quantity,estimate,lo,hi,n,p,section,bins
+initial_first,target,"W_P0 [target, initial_first]",-0.13967828752118766,-0.3526980853735054,0.0766102773303278,688,0.21,name-type,
+initial_first,target,"W_PS [target, initial_first]",2.456280990797811,2.153149899922748,2.760776420453879,688,0.0005,name-type,
+initial_first,target,"W_PS − W_P0 [target, initial_first]",2.5959592783189986,2.244698368209401,2.9437348136952037,688,0.0005,name-type,
+initial_first,target,"P_P0 [target, initial_first]",0.021590507327589877,0.0088914653174566,0.034762216769729126,688,0.0005,name-type,
+initial_first,target,"P_PS [target, initial_first]",0.011591833020022696,0.004913197456078293,0.01803907631951375,688,0.0005,name-type,
+initial_first,control,"W_P0 [control, initial_first]",0.014401064893834279,-0.18554579105105407,0.21740294215338382,622,0.88,name-type,
+initial_first,control,"W_PS [control, initial_first]",0.8968049033689264,0.6516223759975794,1.1516798876936525,622,0.0005,name-type,
+initial_first,control,"W_PS − W_P0 [control, initial_first]",0.882403838475092,0.6032289231931524,1.1810970287819884,622,0.0005,name-type,
+initial_first,control,"P_P0 [control, initial_first]",0.014816996280150811,0.0010178724518750462,0.028255035035142657,622,0.035,name-type,
+initial_first,control,"P_PS [control, initial_first]",0.008011860508220666,0.00023067989450961746,0.016042045145353408,622,0.042,name-type,
+initial_first,TC,TC[W_PS − W_P0] within initial_first (bins with ≥1 per group),1.8001158726178603,1.2404012237434918,2.3401453981686604,1310,0.0005,name-type,11.0
+initial_first,TC,TC[P_P0] within initial_first (bins with ≥1 per group),0.0048190528544016465,-0.020187020786818118,0.029960707219893926,1310,0.665,name-type,11.0
+initial_first,TC,TC[W_P0] within initial_first (bins with ≥1 per group),-0.2923156372301695,-0.6537684763191824,0.06755618482831409,1310,0.111,name-type,11.0
+given_first,target,"W_P0 [target, given_first]",1.3845515113141764,0.9996470497549094,1.7853037947563397,233,0.0005,name-type,
+given_first,target,"W_PS [target, given_first]",2.4723961470646327,1.9329548916586068,3.0457258442720687,233,0.0005,name-type,
+given_first,target,"W_PS − W_P0 [target, given_first]",1.087844635750456,0.5101821794758689,1.6915982074777798,233,0.0005,name-type,
+given_first,target,"P_P0 [target, given_first]",0.07738219964336862,0.0413780055023339,0.11239884046671646,233,0.0005,name-type,
+given_first,target,"P_PS [target, given_first]",0.0121327766908165,-0.008935285484414532,0.03277366415999526,233,0.221,name-type,
+given_first,control,"W_P0 [control, given_first]",0.46995625941973695,0.15911204559806622,0.7638619583646351,294,0.004,name-type,
+given_first,control,"W_PS [control, given_first]",1.1335826914852691,0.7007907264475173,1.57959690839411,294,0.0005,name-type,
+given_first,control,"W_PS − W_P0 [control, given_first]",0.6636264320655323,0.2094833908987695,1.1509779895315095,294,0.002,name-type,
+given_first,control,"P_P0 [control, given_first]",0.036846511942169764,0.011530604138668162,0.06443834718479942,294,0.002,name-type,
+given_first,control,"P_PS [control, given_first]",0.01701376919000484,0.0025815575124092677,0.03322341058642099,294,0.015,name-type,
+given_first,TC,TC[W_PS − W_P0] within given_first (bins with ≥1 per group),0.701255767547369,-0.2746369037702925,1.805875743134654,527,0.15867944621938232,name-type,11.0
+given_first,TC,TC[P_P0] within given_first (bins with ≥1 per group),0.026039454014098372,-0.021784191333632356,0.0685454972281098,527,0.2641107561235357,name-type,11.0
+given_first,TC,TC[W_P0] within given_first (bins with ≥1 per group),0.9010071837532013,0.1660471738604548,1.6007712367283629,527,0.01597444089456869,name-type,11.0

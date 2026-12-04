@@ -1,0 +1,4 @@
+test,quantity,delta,estimate,ci95,holm_level,holm_ci,p,p_kind,rejected,verdict
+T1,"W_PS − W_P0 (Σ L56–63 MLP, fixed true-run final-norm scale), target",0.5,2.1626135489739653,"[1.674268600484256, 2.666133800594433]",0.016666666666666666,"[1.5742931777817086, 2.759651725351596]",0.0005,two-sided bootstrap,True,supported
+T2,"W_P0 inside (−δ1, +δ1), target",0.5,0.07183771623493125,"[-0.24653023089534085, 0.38731183338077907]",0.025,"[-0.30046041060424017, 0.44357675066170543]",0.004,TOST (max of one-sided bootstrap p vs ±δ1),True,no title-specific push at P0 (bounded)
+T3,"P_P0 = mean TS-MRR L56–62 (set ii), target",0.01,0.03131180699420737,"[0.008715545332205843, 0.055346111907438746]",0.05,"[0.008715545332205843, 0.055346111907438746]",0.004,two-sided bootstrap,True,supported

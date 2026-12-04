@@ -1,0 +1,293 @@
+{
+ "rules_sha256": "085ab282e9c78c4a38a50f6779ea25d65c2afd61af90859f327a7bc5ab293b14",
+ "n": 599,
+ "n_target": 299,
+ "n_control": 300,
+ "checks": {
+  "a1_eq_cohort": 1.0,
+  "set_i_min_n": 49,
+  "set_ii_min_n": 49,
+  "set_ii_share_same_given_mean": 0.6524138870907294,
+  "set_ii_share_le_same_first_tok_mean": 0.778746891076965,
+  "set_ii_papers_full_same_given": 0.6427378964941569
+ },
+ "alpha_median": 55000.0,
+ "alpha_range": [
+  3162.277660168379,
+  316227.7660168379
+ ],
+ "gpu_checks": [
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 24,
+   "skipped": 1,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 144,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  },
+  {
+   "n_papers": 25,
+   "skipped": 0,
+   "l63_fp16_dlogit_max": 0.0,
+   "g1_n": 150,
+   "g1_dlogit_max": 0.0,
+   "g1_dlogit_share_le_0p5": 1.0,
+   "g1_rank_exact": 1.0,
+   "g1_mean_abs_dlog10rank": 0.0
+  }
+ ],
+ "Lstar_headline": null,
+ "Lstar_secondary": {
+  "top1": null,
+  "set_i": null,
+  "control": null,
+  "T_minus_C": null,
+  "true_condition": 44,
+  "true_condition_set_i": 44
+ },
+ "P0_ahead_layers": [
+  61
+ ],
+ "L90": {
+  "TS_P0": 59,
+  "TS_PS": 55,
+  "true_P0": 57,
+  "true_PS": 44
+ },
+ "TS_sig_layers": {
+  "P0": [
+   59,
+   60,
+   61
+  ],
+  "PS": [
+   54,
+   55,
+   56,
+   57
+  ]
+ },
+ "verdict": "R4 never apart"
+}

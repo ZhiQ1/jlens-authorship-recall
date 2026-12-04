@@ -1,0 +1,4 @@
+test,quantity,delta,estimate,ci95,holm_level,holm_ci,p,p_kind,rejected,verdict,bins
+U1,"TC[W_PS − W_P0] (Σ L56–63 MLP push, fixed true-run scale; within-bin target − control, equal bin weights)",0.5,1.5581268732359397,"[1.0815849009288168, 2.0330381494090113]",0.016666666666666666,"[0.977326643663558, 2.1258807619895412]",0.0005,two-sided bootstrap,True,supported,11
+U2,"TC[P_P0] (probe mean TS-MRR L56–62, set ii)",0.01,0.008102937477014648,"[-0.014127075121827015, 0.031021986300420554]",0.05,"[-0.014127075121827015, 0.031021986300420554]",0.469,two-sided bootstrap,False,not supported (inconclusive),11
+U3,"TC[W_P0] inside (−0.5, +0.5)",0.5,-0.06699143083866858,"[-0.4076928939558166, 0.26161615041313324]",0.025,"[-0.4402933297353129, 0.3211715203892729]",0.006,TOST (max of one-sided bootstrap p vs ±0.5),True,the P0 push does not differ by recognition (bounded),11

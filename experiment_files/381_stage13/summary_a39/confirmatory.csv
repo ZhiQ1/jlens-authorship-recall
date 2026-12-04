@@ -1,0 +1,6 @@
+test,quantity,estimate,ci,holm_level,holm_ci,p,rejected,verdict
+P1-S1,Delta_fmt (target),-0.021666666666666667,"[-0.043, -0.002]",0.016666666666666666,"[-0.047, +0.003]",0.043,False,no effect (bounded)
+P2-S1,DiD target-control (9 bins),-0.014184209751693343,"[-0.041, +0.011]",0.05,"[-0.041, +0.011]",0.285,False,no effect (bounded)
+P1-S2,Delta_fmt (target),-0.02666666666666667,"[-0.046, -0.008]",0.0125,"[-0.052, -0.002]",0.011,True,reversed
+P2-S2,DiD target-control (9 bins),-0.0194362977292601,"[-0.041, +0.003]",0.025,"[-0.046, +0.007]",0.094,False,no effect (bounded)
+P3,"a: r1(GS->I,true) - r1(U0 tok0,true) | b: a - same with deleted title (target)","[0.35570469798657717, 0.24664429530201343]","[+0.313, +0.398] / [+0.195, +0.299]",0.01,"[+0.297, +0.412] / [+0.176, +0.316]",0.0005,True,supported

@@ -1,0 +1,171 @@
+{
+ "created": "2026-12-03T02:55:59",
+ "script_sha256": "33e75d536eb2bdc272410145bd5fb6e7938842733b1973370d43335ffe7f37ae",
+ "prereg_sha256": "fad09f98231d8e396941d5a1649a82b091fccb81a893df6061042ea45f6e0ea7",
+ "deviations_sha256": "16bbff1e643131074c7e5a8e0eeadc62cf82b4e685619721228628dc9f33f1ce",
+ "seed": 1241,
+ "cap": 100,
+ "bins": [
+  "0-2",
+  "3-4",
+  "5-8",
+  "9-16",
+  "17-32",
+  "33-64",
+  "65-128",
+  "129-256",
+  "257-512",
+  "513-1024",
+  "1025-2048"
+ ],
+ "frame": "cohort papers with group_tight in {target, control}, citation bins 0-2 .. 1025-2048",
+ "exclusions": "paper_id (and ctrl*_paper_id if any) of a18b sample600 and prereg40_sample incl. parity rows",
+ "n_excluded_ids": 1200,
+ "rng_order": "bins ascending; per bin: rng.permutation of control candidates (paper_id order) walked to k_b, then rng.permutation of target candidates walked to the number of controls obtained (C41-a/b); chain-rule failures skipped and counted",
+ "per_bin": {
+  "0-2": {
+   "avail_control": 266,
+   "avail_target": 142,
+   "k_b": 100,
+   "replaced_chain_rule_control": 0,
+   "n_control": 100,
+   "replaced_chain_rule_target": 1,
+   "n_target": 100
+  },
+  "3-4": {
+   "avail_control": 270,
+   "avail_target": 146,
+   "k_b": 100,
+   "replaced_chain_rule_control": 1,
+   "n_control": 100,
+   "replaced_chain_rule_target": 2,
+   "n_target": 100
+  },
+  "5-8": {
+   "avail_control": 247,
+   "avail_target": 176,
+   "k_b": 100,
+   "replaced_chain_rule_control": 0,
+   "n_control": 100,
+   "replaced_chain_rule_target": 1,
+   "n_target": 100
+  },
+  "9-16": {
+   "avail_control": 190,
+   "avail_target": 228,
+   "k_b": 100,
+   "replaced_chain_rule_control": 0,
+   "n_control": 100,
+   "replaced_chain_rule_target": 1,
+   "n_target": 100
+  },
+  "17-32": {
+   "avail_control": 157,
+   "avail_target": 267,
+   "k_b": 100,
+   "replaced_chain_rule_control": 1,
+   "n_control": 100,
+   "replaced_chain_rule_target": 3,
+   "n_target": 100
+  },
+  "33-64": {
+   "avail_control": 133,
+   "avail_target": 341,
+   "k_b": 100,
+   "replaced_chain_rule_control": 0,
+   "n_control": 100,
+   "replaced_chain_rule_target": 0,
+   "n_target": 100
+  },
+  "65-128": {
+   "avail_control": 126,
+   "avail_target": 381,
+   "k_b": 100,
+   "replaced_chain_rule_control": 0,
+   "n_control": 100,
+   "replaced_chain_rule_target": 0,
+   "n_target": 100
+  },
+  "129-256": {
+   "avail_control": 95,
+   "avail_target": 437,
+   "k_b": 95,
+   "replaced_chain_rule_control": 0,
+   "n_control": 95,
+   "replaced_chain_rule_target": 1,
+   "n_target": 95
+  },
+  "257-512": {
+   "avail_control": 75,
+   "avail_target": 473,
+   "k_b": 75,
+   "replaced_chain_rule_control": 0,
+   "n_control": 75,
+   "replaced_chain_rule_target": 0,
+   "n_target": 75
+  },
+  "513-1024": {
+   "avail_control": 23,
+   "avail_target": 543,
+   "k_b": 23,
+   "replaced_chain_rule_control": 1,
+   "n_control": 22,
+   "replaced_chain_rule_target": 0,
+   "n_target": 22
+  },
+  "1025-2048": {
+   "avail_control": 29,
+   "avail_target": 539,
+   "k_b": 29,
+   "replaced_chain_rule_control": 0,
+   "n_control": 29,
+   "replaced_chain_rule_target": 0,
+   "n_target": 29
+  }
+ },
+ "n": 1842,
+ "n_shards": 74,
+ "sha256": "71eec66df974cc29e6924973178d903ecfb584d400f5e6d3319efc7df7f3b717",
+ "groups": {
+  "target": 921,
+  "control": 921
+ },
+ "bin_counts": {
+  "control": {
+   "0-2": 100,
+   "1025-2048": 29,
+   "129-256": 95,
+   "17-32": 100,
+   "257-512": 75,
+   "3-4": 100,
+   "33-64": 100,
+   "5-8": 100,
+   "513-1024": 22,
+   "65-128": 100,
+   "9-16": 100
+  },
+  "target": {
+   "0-2": 100,
+   "1025-2048": 29,
+   "129-256": 95,
+   "17-32": 100,
+   "257-512": 75,
+   "3-4": 100,
+   "33-64": 100,
+   "5-8": 100,
+   "513-1024": 22,
+   "65-128": 100,
+   "9-16": 100
+  }
+ },
+ "parity_n": 25,
+ "parity_rule": "first 25 papers of prereg40_sample (= its shard 0); checks only, never analysed",
+ "overlap_with_exclusions": 0,
+ "chain_rule_fail_in_sample": 0,
+ "n_pairs": 921,
+ "pair_mean_abs_dlog1p_cit": 0.029917548181481825,
+ "replaced_total": {
+  "control": 3,
+  "target": 9
+ }
+}

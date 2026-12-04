@@ -1,0 +1,139 @@
+{
+ "created": "2026-12-02T23:33:00",
+ "script_sha256": "0345d930492ea2dbbd067ac74cbd5608d2163c711a029f10d2107c9aa95b37ea",
+ "prereg_sha256": "729ffee25cc9738d1cbef78413a6136073da7a08de0ae5c7d13a708a9d345a06",
+ "seed": 1240,
+ "frame": "cohort papers with group_tight in {target, control} (= sample600 group definition; sample600 group == group_tight for all its papers: True)",
+ "share": "per-group citation-bin counts of sample600 (30 per bin x 10 bins, all <= 1,024 citations); bins above 1,024 get 0",
+ "exclusions": "paper_id and ctrl*_paper_id columns of sample600, prereg39_sample, prereg16_sample_B",
+ "n_excluded_ids": 5360,
+ "rng_order": "target bins (ascending citations) then control bins; per bin one rng.permutation of the bin candidates (paper_id order); walk the permutation, papers failing the genbattery chain rule are replaced by the next draw",
+ "alloc_target": {
+  "alloc": {
+   "0-2": 28,
+   "3-4": 31,
+   "5-8": 31,
+   "9-16": 30,
+   "17-32": 30,
+   "33-64": 30,
+   "65-128": 30,
+   "129-256": 30,
+   "257-512": 30,
+   "513-1024": 30
+  },
+  "notes": [
+   "bin 0-2: only 28 papers, take all"
+  ],
+  "candidates": 1789,
+  "avail": {
+   "0-2": 28,
+   "9-16": 82,
+   "3-4": 36,
+   "5-8": 58,
+   "33-64": 150,
+   "129-256": 192,
+   "65-128": 160,
+   "17-32": 85,
+   "513-1024": 235,
+   "257-512": 202
+  },
+  "replaced_chain_rule": {
+   "0-2": 0,
+   "3-4": 0,
+   "5-8": 0,
+   "9-16": 0,
+   "17-32": 1,
+   "33-64": 1,
+   "65-128": 0,
+   "129-256": 0,
+   "257-512": 0,
+   "513-1024": 0
+  },
+  "shortfall": {}
+ },
+ "alloc_control": {
+  "alloc": {
+   "0-2": 56,
+   "3-4": 55,
+   "5-8": 55,
+   "9-16": 55,
+   "17-32": 47,
+   "33-64": 22,
+   "65-128": 9,
+   "129-256": 1,
+   "257-512": 0,
+   "513-1024": 0
+  },
+  "notes": [
+   "bin 33-64: only 22 papers, take all",
+   "bin 65-128: only 9 papers, take all",
+   "bin 129-256: only 1 papers, take all",
+   "bin 257-512: only 0 papers, take all",
+   "bin 513-1024: only 0 papers, take all",
+   "bin 17-32: only 47 papers, take all"
+  ],
+  "candidates": 515,
+  "avail": {
+   "5-8": 95,
+   "3-4": 125,
+   "33-64": 22,
+   "9-16": 69,
+   "257-512": 0,
+   "0-2": 123,
+   "513-1024": 0,
+   "17-32": 47,
+   "129-256": 1,
+   "65-128": 9
+  },
+  "replaced_chain_rule": {
+   "0-2": 0,
+   "3-4": 0,
+   "5-8": 0,
+   "9-16": 0,
+   "17-32": 0,
+   "33-64": 0,
+   "65-128": 0,
+   "129-256": 0,
+   "257-512": 0,
+   "513-1024": 0
+  },
+  "shortfall": {}
+ },
+ "n": 600,
+ "n_shards": 24,
+ "sha256": "01f9b22ca16cb3741696a97903ffd9260fc6052b5cb230f61c31e34d3332115c",
+ "groups": {
+  "target": 300,
+  "control": 300
+ },
+ "bins": {
+  "control": {
+   "0-2": 56,
+   "129-256": 1,
+   "17-32": 47,
+   "257-512": 0,
+   "3-4": 55,
+   "33-64": 22,
+   "5-8": 55,
+   "513-1024": 0,
+   "65-128": 9,
+   "9-16": 55
+  },
+  "target": {
+   "0-2": 28,
+   "129-256": 30,
+   "17-32": 30,
+   "257-512": 30,
+   "3-4": 31,
+   "33-64": 30,
+   "5-8": 31,
+   "513-1024": 30,
+   "65-128": 30,
+   "9-16": 30
+  }
+ },
+ "parity_n": 25,
+ "parity_rule": "first 25 rows of sample600 (= its shard 0); checks only, never analysed",
+ "overlap_with_exclusions": 0,
+ "chain_rule_fail_in_sample": 0
+}
