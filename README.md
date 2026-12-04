@@ -1,8 +1,20 @@
-## Current progress (2026-12-02)
+# jlens-authorship-recall — does Qwen3-32B "know" a paper's authors, and where does the answer get lost?
 
-One-sentence answer: *read early, said late — the bottleneck is the late writing step, not reading.*
+**Last updated: 2026-12-02 (deck v79).** Repository layout tidied on 2026-12-03 (old README backups and superseded reports moved to [`archive/`](archive/); nothing deleted). Results from 2026-12-02/03 (addenda 39–41) will be added in the next sync.
 
-New (2026-12-02): the late MLPs do not just write out what has arrived: they use the title's meaning as the key (a same-meaning made-up title makes them supply about 74% of what the true title does), and what they add carries author-level information (another paper by the same first author transfers, clearly more than a same-topic paper); the state carries another ~28%, mostly along the direct residual path to the output. In the multiple-choice prompt the answer letter becomes readable at L50–L52 ("intermediate"; the locked rule literally gives L48, but that point is +0.0005, 1/40 of δ = 0.02) — the same time the title is read in the open prompt; names are written only at L57–L61. Caveats: both maps from the state fit poorly; the same-author donor may be recalled with its own author list; "recognised" is defined by the same multiple-choice output.
+## The answer so far
+
+- **Short answer:** the model *reads* the title early (mainly L40–L50) but *writes* the author late (L57–L61); the bottleneck is the late writing step, not reading.
+- **Latest results (2026-12-02):**
+  - the late MLPs use the title's meaning as the key: a same-meaning made-up title gets about 74 % of the true title's contribution;
+  - what they add carries author-level information: another paper by the same first author transfers clearly more than a same-topic paper.
+- **Caveats:**
+  - both maps from the state fit poorly;
+  - "recognised" is defined by the model's own multiple-choice output.
+
+Evidence strength is labelled throughout: *locked* = pre-registered confirmatory test; *exploratory* = reading rules fixed before data, not pre-registered.
+
+## Current documents
 
 | Item | Current version | Link |
 |---|---|---|
@@ -15,24 +27,20 @@ New (2026-12-02): the late MLPs do not just write out what has arrived: they use
 
 All links are private claude.ai artifacts; ask the owner for access.
 
+## How this repository is organised
+
+| Folder | What is in it |
+|---|---|
+| `experiment_files/` | results per stage: config (incl. locked pre-registrations) → samples → summaries / reports (raw arrays > 20 MB stay on the cluster) |
+| `code/` | `scratch_scripts/` (stage scripts), `by_dir/<dir>/` (analysis, figure and deck builders), `stage_readmes/` |
+| `docs/` | conclusion lists, number checks, figures used in this README |
+| `manifests/` | what was synced when |
+| `archive/` | superseded reports and old README versions (kept for reference) |
+| `STAGES.md` | one table of every stage: data, method, dates |
+
+Reading order for any experiment: **config → sample / controls → raw → summary → figures / reports**. Full map: [Directory map](#directory-map-where-to-find-the-evidence).
+
 ---
-
-
-**Talk slides (Google Slides, latest):** https://docs.google.com/presentation/d/1tYnNLexpAQw0V-gXuUh2Gj0qVws6E8_Vp74ThO7wbv8/edit  
-**Latest complete deck (pptx, 86 slides, 2026-11-13):** [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx)
-
-# README
-
-**newest experiment report**: [stage 1-13 experiment report v30](https://github.com/ZhiQ1/jlens-authorship-recall/blob/main/Stage1-13_report_v30_A4.pdf) (previous: [v29](https://github.com/ZhiQ1/jlens-authorship-recall/blob/main/Stage1-13_report_v29e_A4.pdf)); number check of every conclusion: [docs/numcheck_claims_check_20261108c.csv](docs/numcheck_claims_check_20261108c.csv); conclusions by tier: [docs/conclusions_v30.md](docs/conclusions_v30.md)
-
-> **Current documents (Stages 1–13 and the post-defence work, kept up to date):**
-> - **Report:** [Stage 1–13 experiment report](https://claude.ai/artifact/QB335qoaBWvSdFyfvc2bSe) (v30, 2026-11-08: batch 1 complete, groups C / D completed, Stage 8 premises and new limitations)
-> - **Slides:** talk deck in Google Slides (link at the top) and [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx) (86 slides, 2026-11-13); current HTML deck: [Stage 1–13 deck](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) (v79, 2026-12-02; see the top of this page)
-> - **Methods handbook:** [Stage 1–13 methods handbook](https://claude.ai/artifact/W7r7xVte3eaNcbo8D8cybo) (2026-11-08 c)
-> - **Downloads (PDF / pptx):** [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta)
->
-> Both pages are private claude.ai artifacts; ask the owner for access.
-
 ## One-Page Summary
 
 **Question: Can a paper's title raise the readout score of the correct author?**
@@ -289,3 +297,43 @@ One line per item: what it is, the conclusion, the status, and the result file (
 | Not done | Stage 7.1B (superseded by Stage 10); Stage 8 GPU re-run of W (3-4, 3-5; user decision 2026-11-06) | — | not done | — |
 
 Raw files not in the repo: Stage 10–13 raw/ (regenerable, > 20 MB).
+
+---
+
+## History: earlier top-of-page notes (kept as written; superseded by the sections above)
+
+## Current progress (2026-12-02)
+
+One-sentence answer: *read early, said late — the bottleneck is the late writing step, not reading.*
+
+New (2026-12-02): the late MLPs do not just write out what has arrived: they use the title's meaning as the key (a same-meaning made-up title makes them supply about 74% of what the true title does), and what they add carries author-level information (another paper by the same first author transfers, clearly more than a same-topic paper); the state carries another ~28%, mostly along the direct residual path to the output. In the multiple-choice prompt the answer letter becomes readable at L50–L52 ("intermediate"; the locked rule literally gives L48, but that point is +0.0005, 1/40 of δ = 0.02) — the same time the title is read in the open prompt; names are written only at L57–L61. Caveats: both maps from the state fit poorly; the same-author donor may be recalled with its own author list; "recognised" is defined by the same multiple-choice output.
+
+| Item | Current version | Link |
+|---|---|---|
+| **Stage 1–13 deck (HTML, 200 slides; summary chapter = slides 133–169, organised by the model's internal mechanism; gap ① (late MLPs) and gap ② (inside the multiple-choice prompt) on slides 160–165)** | **v79** (2026-12-02) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
+| Main PPT (pptx, 208 slides; same order as the HTML deck) | v23d (on the cluster; download page still carries v23c) | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
+| Main speaker script (200 pages, EN/ZH) | v74 | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
+| Leader deck (68 slides) | v17o | [preview](https://claude.ai/artifact/JwGbLB7mxszqDu1cTPWQdx) · download page |
+| Hypothesis → experiment → conclusion tree | final (2026-11-24) | [tree doc](https://claude.ai/artifact/TAHNtUL42juc24YN7bCYoh) |
+| Latest locked pre-registrations | addenda 35–37 (gap ①: what the late MLPs add; run) and addendum 38 (gap ②: inside the multiple-choice prompt; run) + deviation note D38-1; addendum 34 (H1 format-lock supplement) locked, not yet run | `experiment_files/391_groups/config/` |
+
+All links are private claude.ai artifacts; ask the owner for access.
+
+---
+
+
+**Talk slides (Google Slides, latest):** https://docs.google.com/presentation/d/1tYnNLexpAQw0V-gXuUh2Gj0qVws6E8_Vp74ThO7wbv8/edit  
+**Latest complete deck (pptx, 86 slides, 2026-11-13):** [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx)
+
+# README
+
+**newest experiment report**: [stage 1-13 experiment report v30](https://github.com/ZhiQ1/jlens-authorship-recall/blob/main/Stage1-13_report_v30_A4.pdf) (previous: [v29](https://github.com/ZhiQ1/jlens-authorship-recall/blob/main/archive/Stage1-13_report_v29e_A4.pdf)); number check of every conclusion: [docs/numcheck_claims_check_20261108c.csv](docs/numcheck_claims_check_20261108c.csv); conclusions by tier: [docs/conclusions_v30.md](docs/conclusions_v30.md)
+
+> **Current documents (Stages 1–13 and the post-defence work, kept up to date):**
+> - **Report:** [Stage 1–13 experiment report](https://claude.ai/artifact/QB335qoaBWvSdFyfvc2bSe) (v30, 2026-11-08: batch 1 complete, groups C / D completed, Stage 8 premises and new limitations)
+> - **Slides:** talk deck in Google Slides (link at the top) and [Stage1-13_talk_deck_latest.pptx](Stage1-13_talk_deck_latest.pptx) (86 slides, 2026-11-13); current HTML deck: [Stage 1–13 deck](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) (v79, 2026-12-02; see the top of this page)
+> - **Methods handbook:** [Stage 1–13 methods handbook](https://claude.ai/artifact/W7r7xVte3eaNcbo8D8cybo) (2026-11-08 c)
+> - **Downloads (PDF / pptx):** [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta)
+>
+> Both pages are private claude.ai artifacts; ask the owner for access.
+
