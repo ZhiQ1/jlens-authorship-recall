@@ -1,0 +1,71 @@
+{
+ "precondition_gap_Bp": {
+  "b600 target (primary)": {
+   "gap": 1.4318789510783074,
+   "ci": [
+    1.136049672649523,
+    1.738813120876928
+   ],
+   "ok": "True"
+  },
+  "bsa guarded (primary)": {
+   "gap": 2.9651501450938302,
+   "ci": [
+    2.2833403637023437,
+    3.695608905686995
+   ],
+   "ok": "True"
+  }
+ },
+ "fict_minus_tp6": {
+  "est": 0.28047157249168664,
+  "ci": [
+   0.15364649253409193,
+   0.41904587569827817
+  ]
+ },
+ "sa_minus_tp": {
+  "est": 0.416996806804927,
+  "ci": [
+   0.3152591858952726,
+   0.5303695766720712
+  ]
+ },
+ "readings": [
+  "K1 band A's key is meaning-based \u2014 beyond topic (meaning of THIS title, not just its field/topic)",
+  "K2 band A already writes author-level information",
+  "partial transfer (0.2\u20130.5, CI > 0): b600:tp6"
+ ],
+ "warns": [
+  "NOTE fict: R_A = +0.821 \u2265 0.5 \u2014 the donor's band-A write itself already pushes the gold token (key and content not separated)",
+  "NOTE tp6: R_A = +0.565 \u2265 0.5 \u2014 the donor's band-A write itself already pushes the gold token (key and content not separated)",
+  "NOTE sa: R_A = +0.986 \u2265 0.5 \u2014 the donor's band-A write itself already pushes the gold token (key and content not separated)",
+  "NOTE tp: R_A = +0.585 \u2265 0.5 \u2014 the donor's band-A write itself already pushes the gold token (key and content not separated)"
+ ],
+ "checks": {
+  "b600": {
+   "w1_share": 1.0,
+   "w2_share": 1.0,
+   "w3_share": 1.0,
+   "w4_share": 0.824,
+   "w6_share": 1.0,
+   "n_files": 24,
+   "n_papers": 599,
+   "skipped": 1
+  },
+  "bsa": {
+   "w1_share": 1.0,
+   "w2_share": 1.0,
+   "w3_share": 1.0,
+   "w4_share": 0.84,
+   "w6_share": 1.0,
+   "n_files": 15,
+   "n_papers": 355,
+   "skipped": 0
+  },
+  "w5_parity_bandAB": {
+   "n": 42,
+   "share": 1.0
+  }
+ }
+}

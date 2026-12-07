@@ -1,5 +1,5 @@
 """EXPLORATORY (new file 2026-12-03) X1: is the silent first answer position a POSITION gate or a TOKEN-TYPE gate?
-Rules: 381_stage13/summary_x1/rules_written_before_data.md (sha 1f4177f5...). Reuses a40_writeout.py / genbattery.py read-only.
+Rules: 381_stage13/summary_gatetype/rules_written_before_data.md (sha 1f4177f5...). Reuses a40_writeout.py / genbattery.py read-only.
 Formats whose first answer token is the surname: SF (" Surname, Given") after the Stage-10 '\nAuthors:' prompt, and CIT
 (a39 S1 '\nIn-text citation: (' + 'Surname'). Records exactly as a40 (a40_writeout.one) at two positions F (first) and G."""
 import os, sys, json, time, argparse
@@ -9,8 +9,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import a18b_common as A
 import a40_writeout as W
 
-RULES = A.R13 / 'summary_x1/rules_written_before_data.md'; RULES_SHA = '1f4177f5f7eece689c41e04c56425e3085959527bda021640a0be1d0d009d5a1'
-OUT = Path(os.environ.get('X1_OUT', A.R13 / 'raw/x1')); SUM = Path(os.environ.get('X1_SUM', A.R13 / 'summary_x1'))
+RULES = A.R13 / 'summary_gatetype/rules_written_before_data.md'; RULES_SHA = '1f4177f5f7eece689c41e04c56425e3085959527bda021640a0be1d0d009d5a1'
+OUT = Path(os.environ.get('X1_OUT', A.R13 / 'raw/gatetype')); SUM = Path(os.environ.get('X1_SUM', A.R13 / 'summary_gatetype'))
 CONDS = ['true', 'false_0', 'false_1']; FMTS = ['SF', 'CIT']; WL = W.W_L
 CIT_SUFFIX = '\nIn-text citation: ('                        # = a39_surname_first.SUFFIX['S1']
 NPAP = {'n': None}

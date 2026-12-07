@@ -5,7 +5,7 @@
 #SBATCH -c 8
 #SBATCH --mem=64G
 #SBATCH -t 00:45:00
-#SBATCH -o /scratch/zhang.zhiqi2/jlens/381_stage13/logs/x1/tiny_%j.log
+#SBATCH -o /scratch/zhang.zhiqi2/jlens/381_stage13/logs/gatetype/tiny_%j.log
 #SBATCH --mail-type=FAIL
 #SBATCH --mail-user=zhang.zhiqi2@northeastern.edu
 export HF_HOME=/scratch/zhang.zhiqi2/hf HF_HUB_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1

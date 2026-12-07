@@ -3,14 +3,14 @@ Recipient = true-title chain (genbattery.chain); at PS the L52-56 MLP outputs ar
 the recipient's name tokens). Donors = addendum 37 sets (fict made-up same-meaning title, same-first-author paper, topic paper) +
 false_0 (baseline), false_1 (control), tp6 (topic control for b600), self (construction check).
 
-Rules (written before any data, read-only, sha checked at every start): 381_stage13/summary_x2/rules_written_before_data.md
+Rules (written before any data, read-only, sha checked at every start): 381_stage13/summary_bandkey/rules_written_before_data.md
 Read-only imports: a18b_common, genbattery (chain), e2ext_b (recipients, fict titles, norm, EMB). Model weights never changed.
 
 Commands:
   precheck                       CPU: freeze tp6 donors for b600, chains, donor alignment (WARN only)  -> raw/x2key/config/
   tiny --root DIR [--npap N]     whole pipeline on a random 64-layer model (CPU), incl. skip-if-done and analysis
   work --run b600|bsa --shards S GPU                                                                    -> raw/x2key/<run>/shard_KKK.npz
-  analyze [--root DIR --out DIR] CPU                                                                    -> summary_x2/
+  analyze [--root DIR --out DIR] CPU                                                                    -> summary_bandkey/
 Only code crashes exit non-zero; every numeric check is a WARN.
 """
 import argparse, hashlib, json, os, sys, time
@@ -21,9 +21,9 @@ H = Path.home() / 'jlens_work'
 sys.path.insert(0, str(H / '13_stage13'))
 import a18b_common as A
 
-RULES = A.R13 / 'summary_x2/rules_written_before_data.md'
+RULES = A.R13 / 'summary_bandkey/rules_written_before_data.md'
 RULES_SHA = '8a2ba9cdae3d5c17bbbe8dbe85a6c71f0f141f2ce2f87964ba7263cf5f47d696'
-P = dict(out=A.R13 / 'raw/x2key', sum=A.R13 / 'summary_x2')
+P = dict(out=A.R13 / 'raw/x2key', sum=A.R13 / 'summary_bandkey')
 NL = 64; A_L = [52, 53, 54, 55, 56]; B_L = [57, 58, 59, 60, 61]; LATE = [62, 63]; POS = ['P0', 'PS']
 NB, BSEED = 2000, 47
 COPIES = {'b600': ['true', 'self', 'f0', 'f1', 'fict', 'tp6'], 'bsa': ['true', 'self', 'f0', 'f1', 'sa', 'tp']}

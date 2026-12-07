@@ -1,0 +1,49 @@
+{
+ "rules_sha256": "a9308a107ddace8bca21fa2af8a8c300c67f865c063a42de5a4e7fc2722a66f0",
+ "created": "2026-12-04T05:03:32",
+ "tiny": false,
+ "n_shards": 74,
+ "n_rows": 3684,
+ "boot": {
+  "nb": 2000,
+  "seed": 41
+ },
+ "checks": {
+  "skipped": 0,
+  "single_name_equal_mean": 0.8513513513513513,
+  "single_tok_equal_mean": 0.7297297297297297,
+  "single_argmax_equal_mean": 0.918918918918919,
+  "distinct10_min": 1.0,
+  "empty_candidates_share": 0.0016829533116178067,
+  "group_eq_tight": true
+ },
+ "rates": {},
+ "tc": {},
+ "diffs": {},
+ "hits_true_first_token_in_top10": 0.8375,
+ "hits_any10_from_other_first_token": 13,
+ "top1_pick_is_c1_share_target_true": 0.28555917480998916,
+ "reading": "R1: the knowledge is retrievable when the initial gate is searched",
+ "primary": {
+  "top5_minus_greedy": [
+   0.05428881650380022,
+   0.039733371123615704,
+   0.06908170341394025
+  ],
+  "tc_top5": [
+   0.08955807872488288,
+   0.06291741986056451,
+   0.11613051335119313
+  ],
+  "ratio_top5_over_greedy": 3.941176470588235,
+  "growth_title_specific_top5": [
+   0.05428881650380022,
+   0.039733371123615704,
+   0.06908170341394025
+  ]
+ },
+ "warns": [
+  "WARN single_name_equal_mean = 0.851 (threshold 1.0)",
+  "WARN single_argmax_equal_mean = 0.919 (threshold 1.0)"
+ ]
+}

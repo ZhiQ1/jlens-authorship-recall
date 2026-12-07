@@ -13,3 +13,21 @@ Note for the docs: all tokens' outputs converge in the last layers — a general
 6. **(2026-12-03) The "a person name comes next" signal appears very late.** In the mid-band analysis (summary_midband/report.md), name-type and format tokens dominate the block writes only at L60–L62 (PS, true title, L62: name 0.53, initial 0.30, format 0.08); band L52–56 looks like random directions for these categories. From the content side this supports H1's "format layer is late"; it complements the cutting experiments (format-locking test: the locked L56 result was an attention-sink artefact, format layer "not pinned down"). Write the two together: cutting could not locate the format layer; the content of the writes says the name-type signal only forms at L60–62. Exploratory, heuristic token categories.
 
    - **Update 2026-12-03 (puzzle 4, band A → B, summary_bandAB/):** at PS band B transforms band A's write: removing band A's title-specific MLP part (L52–56) removes 86 % of band B's title-specific push; flipping it lowers B further; B never rises → not cancellation. The anti-aligned cos −0.08 is a small part of B that itself depends on A. The A→B dependence is mostly general (control also depends, T−C −0.33 n.s.). P0 inconclusive. So the L52→L57 gap looks like a two-stage relay (A prepares, B writes), mechanism of the "key" still open.
+
+## Update 2026-12-04 (X1 gate type, exploratory; summary_gatetype/)
+- #5: a surname placed in the first answer slot gets only +0.27 to +0.50, against +1.51 for the same surname when it is not first. The gate is mainly the first answer position, not the initial token type; the token-type part is small (+0.39).
+- #7 (new): after "Surname," the position that predicts the given name or initial gets a negative title-specific MLP push (−1.05; target −1.78). The behavioural a39 P3 says the opposite (easier once the surname is given). Unresolved: candidates are an indirect effect, an attention-path effect, or a scale effect.
+
+## Update 2026-12-04 (X2 band key, exploratory; summary_bandkey/)
+- #4: band A's write is meaning-based and already author-level. Replacing it with a donor's write restores band-B push: made-up same-meaning title 0.71, same-first-author paper 0.93, topic paper 0.43–0.52, different paper 0.04. Still open: is it a "key" that band B reads, or band A already writing the surname with band B amplifying it? Band A's own direct push recovers just as much, so this test cannot separate the two.
+
+## Update 2026-12-06 (after-surname, exploratory; summary_aftersurname/)
+- #7 resolved. Behaviourally the title helps the token after "Surname," (Δgold logit +2.36, rank better), which agrees with a39 P3. This help comes mainly through late attention (+1.42). The late-MLP term at that position changes sign with the scale convention (fixed −1.05, own +0.20; rms ratio 1.16–1.26), so it is not a negative push.
+
+## Update 2026-12-06 (key vs written surname, exploratory; summary_keyvsname/)
+- #4: band B reads more than a written surname.
+  - Removing the surname direction from band A's write at the surname position does not lower band-B push. That direction spans about 10 unembedding rows (+16 nearest rows as a stricter variant), carries 0.2–0.5 % of band A's write norm and 100 % of its direct push. The push even rises to 1.08–1.31× the full value, which looks like compensation.
+  - A random subspace of the same size changes nothing (1.00×).
+  - The surname component alone gives ≈ −0.05 to −0.08 of band-B push.
+  - So band B is triggered by the other ~99.8 % of band A's write: a "key", not an amplified surname.
+- Still open: what that key consists of (title meaning or author identity), and why band B pushes more once band A's own surname write is removed.

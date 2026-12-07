@@ -1,8 +1,8 @@
-"""X5 (EXPLORATORY, new file 2026-12-03): given-first P0 push — author memory or topic prior? Rules summary_x5/rules_written_before_data.md."""
+"""X5 (EXPLORATORY, new file 2026-12-03): given-first P0 push — author memory or topic prior? Rules summary_givenfirst/rules_written_before_data.md."""
 import sys; from pathlib import Path; import numpy as np, pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import a18b_common as A, a40_writeout as W
-OUT = A.R13 / 'summary_x5'
+OUT = A.R13 / 'summary_givenfirst'
 D = W.load_raw(A.R13 / 'raw/a41'); pids = D['paper_id']; C = list(W.CONDS)
 mlp = D['mlp'].astype(float); rms = D['rms'].astype(float); L = list(range(56, 64))
 W0 = (mlp[:, C.index('true'), L, 0].sum(1) - mlp[:, C.index('false_0'), L, 0].sum(1)) * rms[:, C.index('true'), 0]

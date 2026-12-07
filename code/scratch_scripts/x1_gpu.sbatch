@@ -7,7 +7,7 @@
 #SBATCH -c 8
 #SBATCH --mem=110G
 #SBATCH -t 01:00:00
-#SBATCH -o /scratch/zhang.zhiqi2/jlens/381_stage13/logs/x1/gpu_%x_%j.log
+#SBATCH -o /scratch/zhang.zhiqi2/jlens/381_stage13/logs/gatetype/gpu_%x_%j.log
 #SBATCH --mail-type=END,FAIL
 #SBATCH --mail-user=zhang.zhiqi2@northeastern.edu
 # X1 GPU worker (exploratory). env: SHARDS (e.g. 0,99 or all), MAXMIN. Skips finished shards; checks WARN only.

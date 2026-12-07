@@ -1,0 +1,954 @@
+{
+ "meta": {
+  "rules_sha256": "6f4ee3f1993a122bc4abfe01e81cab8a63be0606011699be698e263ed82330e6",
+  "model": "Qwen/Qwen3-14B",
+  "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "sample_sha256": "71eec66df974cc29e6924973178d903ecfb584d400f5e6d3319efc7df7f3b717",
+  "script_sha256": "431253d9138cb71225d242dae491e02bc45faa928ae41508267c0ef8caa55f26",
+  "run_script_sha256": "8caecbd7cefb46a84e9da238be57f1d9e8556d857db33a72b54959f0e4a3e9a0",
+  "created": "2026-12-04T05:18:50",
+  "n": 1842,
+  "n_target": 921,
+  "n_control": 921,
+  "n_sample": 1842,
+  "shards": 74,
+  "tiny": false,
+  "compute_seconds_sum": 598.2,
+  "boot": {
+   "nb": 2000,
+   "seed": 3103,
+   "kind": "author-team cluster bootstrap, one shared draw (a18b_common.Boot)"
+  }
+ },
+ "checks": {
+  "dla_sum_within_tol_share_min": 1.0,
+  "dla_ratio_max": 0.15261028707027435,
+  "skipped": 0,
+  "true_P0_rank_le10_share": 0.43485342019543977,
+  "true_PS_rank_le10_share": 0.26547231270358307
+ },
+ "readings": {
+  "a": "the first-token silence replicates",
+  "b": "the recognition-specific surname push replicates"
+ },
+ "primary": [
+  {
+   "quantity": "W_P0 [target] (\u03a3 L32\u201339)",
+   "estimate": 0.11068192822489963,
+   "lo": -0.0558129015709286,
+   "hi": 0.27442215466339476,
+   "n": 921,
+   "p": 0.18,
+   "section": "primary"
+  },
+  {
+   "quantity": "W_PS [target] (\u03a3 L32\u201339)",
+   "estimate": 1.6315945105837328,
+   "lo": 1.350240692050545,
+   "hi": 1.9129967247687225,
+   "n": 921,
+   "p": 0.0005,
+   "section": "primary"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [target] (\u03a3 L32\u201339)",
+   "estimate": 1.5209125823588334,
+   "lo": 1.2303175476529955,
+   "hi": 1.7990605416822165,
+   "n": 921,
+   "p": 0.0005,
+   "section": "primary"
+  },
+  {
+   "quantity": "TC[W_PS \u2212 W_P0] (\u03a3 L32\u201339, equal bin weights)",
+   "estimate": 1.2196725893020703,
+   "lo": 0.7936437137670541,
+   "hi": 1.6158835708731405,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "primary",
+   "bins": 11
+  }
+ ],
+ "stats": [
+  {
+   "quantity": "W_P0 [target] (\u03a3 L32\u201339)",
+   "estimate": 0.11068192822489963,
+   "lo": -0.0558129015709286,
+   "hi": 0.27442215466339476,
+   "n": 921,
+   "p": 0.18,
+   "section": "primary"
+  },
+  {
+   "quantity": "W_PS [target] (\u03a3 L32\u201339)",
+   "estimate": 1.6315945105837328,
+   "lo": 1.350240692050545,
+   "hi": 1.9129967247687225,
+   "n": 921,
+   "p": 0.0005,
+   "section": "primary"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [target] (\u03a3 L32\u201339)",
+   "estimate": 1.5209125823588334,
+   "lo": 1.2303175476529955,
+   "hi": 1.7990605416822165,
+   "n": 921,
+   "p": 0.0005,
+   "section": "primary"
+  },
+  {
+   "quantity": "TC[W_PS \u2212 W_P0] (\u03a3 L32\u201339, equal bin weights)",
+   "estimate": 1.2196725893020703,
+   "lo": 0.7936437137670541,
+   "hi": 1.6158835708731405,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "primary",
+   "bins": 11
+  },
+  {
+   "quantity": "W_P0 [control] (\u03a3 L32\u201339)",
+   "estimate": 0.13041323386778958,
+   "lo": -0.0078120669964377686,
+   "hi": 0.2645288934476271,
+   "n": 921,
+   "p": 0.071,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS [control] (\u03a3 L32\u201339)",
+   "estimate": 0.5503501859211056,
+   "lo": 0.31216881869163,
+   "hi": 0.7899341032712363,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [control] (\u03a3 L32\u201339)",
+   "estimate": 0.4199369520533161,
+   "lo": 0.19784201668892418,
+   "hi": 0.6398911118388888,
+   "n": 921,
+   "p": 0.001,
+   "section": "per-group"
+  },
+  {
+   "quantity": "TC[W_P0] (\u03a3 L32\u201339)",
+   "estimate": -0.15169838586636103,
+   "lo": -0.44028633226186487,
+   "hi": 0.13587233546151412,
+   "n": 1842,
+   "p": 0.321,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[W_PS] (\u03a3 L32\u201339)",
+   "estimate": 1.0679742034357096,
+   "lo": 0.6627928729124837,
+   "hi": 1.4762670734618002,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "W_P0 [target] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": -0.006505315893426819,
+   "lo": -0.15112502821851667,
+   "hi": 0.13633692234303948,
+   "n": 921,
+   "p": 0.939,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS [target] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.8634256792917595,
+   "lo": 0.6215805140874721,
+   "hi": 1.114719738033095,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [target] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.8699309951851862,
+   "lo": 0.615067544658888,
+   "hi": 1.1176645661488418,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_P0 [control] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.061260474180714494,
+   "lo": -0.06552169291827564,
+   "hi": 0.19252785128747402,
+   "n": 921,
+   "p": 0.37,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS [control] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.34266170392896667,
+   "lo": 0.12026304832834755,
+   "hi": 0.5643201387919116,
+   "n": 921,
+   "p": 0.003,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [control] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.28140122974825216,
+   "lo": 0.08688548918520464,
+   "hi": 0.4886460413849209,
+   "n": 921,
+   "p": 0.01,
+   "section": "per-group"
+  },
+  {
+   "quantity": "TC[W_PS \u2212 W_P0] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.6487828766595963,
+   "lo": 0.2453755624706612,
+   "hi": 1.0113176606582348,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[W_P0] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": -0.18451603555648824,
+   "lo": -0.4402004999771756,
+   "hi": 0.06859541972567085,
+   "n": 1842,
+   "p": 0.173,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[W_PS] (last 1/8: \u03a3 L35\u201339)",
+   "estimate": 0.4642668411031081,
+   "lo": 0.07402167354095755,
+   "hi": 0.8328358672666141,
+   "n": 1842,
+   "p": 0.018,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "W_P0 [target] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 0.16536542957196843,
+   "lo": 0.03623640064355233,
+   "hi": 0.2900084838612518,
+   "n": 921,
+   "p": 0.015,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS [target] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 1.5967706330296771,
+   "lo": 1.3477467616539405,
+   "hi": 1.840718213205342,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [target] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 1.4314052034577087,
+   "lo": 1.1716646560537332,
+   "hi": 1.6719521742860923,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_P0 [control] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 0.16682640150020467,
+   "lo": 0.05100071970491626,
+   "hi": 0.2738421407671807,
+   "n": 921,
+   "p": 0.005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS [control] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 0.6441384055888852,
+   "lo": 0.45517946358680333,
+   "hi": 0.822466004953377,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "W_PS \u2212 W_P0 [control] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 0.4773120040886806,
+   "lo": 0.30205977295559683,
+   "hi": 0.6535700398833098,
+   "n": 921,
+   "p": 0.0005,
+   "section": "per-group"
+  },
+  {
+   "quantity": "TC[W_PS \u2212 W_P0] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 1.0832222537022593,
+   "lo": 0.737323447275937,
+   "hi": 1.4242836150989098,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[W_P0] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": -0.06591378028703113,
+   "lo": -0.27222384376360276,
+   "hi": 0.1557521812022662,
+   "n": 1842,
+   "p": 0.57,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[W_PS] (\u03a3 L32\u201339, true \u2212 mean(false_0\u20264))",
+   "estimate": 1.0173084734152282,
+   "lo": 0.6963170551452644,
+   "hi": 1.3307724168181183,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "per-group",
+   "bins": 11
+  },
+  {
+   "quantity": "log10 rank, true title, P0 [target]",
+   "estimate": 1.1312282105486335,
+   "lo": 1.0844659444898026,
+   "hi": 1.1786179025059262,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "title effect on log10 rank (false_0 \u2212 true), P0 [target]",
+   "estimate": 0.21614791938707248,
+   "lo": 0.1809083068497293,
+   "hi": 0.2505731622535898,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "log10 rank, true title, P0 [control]",
+   "estimate": 1.320028191887275,
+   "lo": 1.266234475165477,
+   "hi": 1.375588027855501,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "title effect on log10 rank (false_0 \u2212 true), P0 [control]",
+   "estimate": 0.1023674361913884,
+   "lo": 0.07407348504958326,
+   "hi": 0.13237402242119556,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "TC[log10 rank true title, P0] (negative = target ranked better)",
+   "estimate": -0.2075556065257982,
+   "lo": -0.29297401113384736,
+   "hi": -0.12914278512097305,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "rank",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[log10 rank false_0 \u2212 true, P0] (positive = larger title effect for target)",
+   "estimate": 0.11395736699865133,
+   "lo": 0.05818175775071302,
+   "hi": 0.16709099820086565,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "rank",
+   "bins": 11
+  },
+  {
+   "quantity": "log10 rank, true title, PS [target]",
+   "estimate": 1.5359018697228677,
+   "lo": 1.4715231865523093,
+   "hi": 1.6002315345426523,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "title effect on log10 rank (false_0 \u2212 true), PS [target]",
+   "estimate": 0.6509918567053206,
+   "lo": 0.5930723756691509,
+   "hi": 0.7065625009350859,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "log10 rank, true title, PS [control]",
+   "estimate": 1.9396323604492305,
+   "lo": 1.8657790950568618,
+   "hi": 2.0124148688844157,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "title effect on log10 rank (false_0 \u2212 true), PS [control]",
+   "estimate": 0.2387980779820563,
+   "lo": 0.19969599606924202,
+   "hi": 0.2767441309572514,
+   "n": 921,
+   "p": 0.0005,
+   "section": "rank"
+  },
+  {
+   "quantity": "TC[log10 rank true title, PS] (negative = target ranked better)",
+   "estimate": -0.4209404204564317,
+   "lo": -0.5171889242636976,
+   "hi": -0.31635437566998176,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "rank",
+   "bins": 11
+  },
+  {
+   "quantity": "TC[log10 rank false_0 \u2212 true, PS] (positive = larger title effect for target)",
+   "estimate": 0.4425408976982682,
+   "lo": 0.3640161547778654,
+   "hi": 0.5206563756232833,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "rank",
+   "bins": 11
+  },
+  {
+   "quantity": "32B W_P0 [target] (\u03a3 L56\u201363)",
+   "estimate": 0.24593033693987632,
+   "lo": 0.06449549515551699,
+   "hi": 0.4417445794832417,
+   "n": 921,
+   "p": 0.008,
+   "section": "32B"
+  },
+  {
+   "quantity": "32B W_PS [target] (\u03a3 L56\u201363)",
+   "estimate": 2.460357897866399,
+   "lo": 2.1882517220266458,
+   "hi": 2.725135486152162,
+   "n": 921,
+   "p": 0.0005,
+   "section": "32B"
+  },
+  {
+   "quantity": "32B W_PS \u2212 W_P0 [target] (\u03a3 L56\u201363)",
+   "estimate": 2.2144275609265227,
+   "lo": 1.902881953147762,
+   "hi": 2.5168423803900537,
+   "n": 921,
+   "p": 0.0005,
+   "section": "32B"
+  },
+  {
+   "quantity": "14B \u2212 32B W_P0 [target] (paired)",
+   "estimate": -0.13524840871497665,
+   "lo": -0.27856431822726246,
+   "hi": 0.011409773989371734,
+   "n": 921,
+   "p": 0.074,
+   "section": "32B"
+  },
+  {
+   "quantity": "14B \u2212 32B W_PS [target] (paired)",
+   "estimate": -0.8287633872826662,
+   "lo": -1.0519219837714833,
+   "hi": -0.6232914805227585,
+   "n": 921,
+   "p": 0.0005,
+   "section": "32B"
+  },
+  {
+   "quantity": "32B W_P0 [control] (\u03a3 L56\u201363)",
+   "estimate": 0.16917666937356188,
+   "lo": -0.0004832080340080576,
+   "hi": 0.3358540986401662,
+   "n": 921,
+   "p": 0.051,
+   "section": "32B"
+  },
+  {
+   "quantity": "32B W_PS [control] (\u03a3 L56\u201363)",
+   "estimate": 0.9727523260621649,
+   "lo": 0.756673186250709,
+   "hi": 1.20277200287867,
+   "n": 921,
+   "p": 0.0005,
+   "section": "32B"
+  },
+  {
+   "quantity": "32B W_PS \u2212 W_P0 [control] (\u03a3 L56\u201363)",
+   "estimate": 0.8035756566886031,
+   "lo": 0.5625502086597249,
+   "hi": 1.0590743636272113,
+   "n": 921,
+   "p": 0.0005,
+   "section": "32B"
+  },
+  {
+   "quantity": "14B \u2212 32B W_P0 [control] (paired)",
+   "estimate": -0.038763435505772284,
+   "lo": -0.17991712473701987,
+   "hi": 0.10532703394230139,
+   "n": 921,
+   "p": 0.586,
+   "section": "32B"
+  },
+  {
+   "quantity": "14B \u2212 32B W_PS [control] (paired)",
+   "estimate": -0.42240214014105926,
+   "lo": -0.6263170548016922,
+   "hi": -0.22264301525781532,
+   "n": 921,
+   "p": 0.0005,
+   "section": "32B"
+  },
+  {
+   "quantity": "32B TC[W_PS \u2212 W_P0] (\u03a3 L56\u201363)",
+   "estimate": 1.5581268732359397,
+   "lo": 1.0960051425944597,
+   "hi": 2.0135799495382636,
+   "n": 1842,
+   "p": 0.0005,
+   "section": "32B",
+   "bins": 11
+  },
+  {
+   "quantity": "32B TC[W_P0] (\u03a3 L56\u201363)",
+   "estimate": -0.06699143083866858,
+   "lo": -0.3941128046860976,
+   "hi": 0.2562596087008416,
+   "n": 1842,
+   "p": 0.685,
+   "section": "32B",
+   "bins": 11
+  },
+  {
+   "quantity": "14B \u2212 32B TC[W_PS \u2212 W_P0] (paired papers)",
+   "estimate": -0.33845428393386917,
+   "lo": -0.7551707145865292,
+   "hi": 0.10206210112420823,
+   "n": 1842,
+   "p": 0.126,
+   "section": "32B",
+   "bins": 11
+  },
+  {
+   "quantity": "W_P0 [target, initial_first]",
+   "estimate": -0.2758123084387243,
+   "lo": -0.45569268911505373,
+   "hi": -0.09331880771099152,
+   "n": 688,
+   "p": 0.002,
+   "section": "name-type"
+  },
+  {
+   "quantity": "W_PS [target, initial_first]",
+   "estimate": 1.5575700668423709,
+   "lo": 1.2383633248158368,
+   "hi": 1.8808300245397656,
+   "n": 688,
+   "p": 0.0005,
+   "section": "name-type"
+  },
+  {
+   "quantity": "W_P0 [control, initial_first]",
+   "estimate": 0.008682472485552595,
+   "lo": -0.14779820696927035,
+   "hi": 0.1784313067774538,
+   "n": 622,
+   "p": 0.918,
+   "section": "name-type"
+  },
+  {
+   "quantity": "W_PS [control, initial_first]",
+   "estimate": 0.5211252299646945,
+   "lo": 0.23790844532762342,
+   "hi": 0.7944678788617489,
+   "n": 622,
+   "p": 0.0005,
+   "section": "name-type"
+  },
+  {
+   "quantity": "TC[W_P0] within initial_first",
+   "estimate": -0.4586509253628917,
+   "lo": -0.787309670891606,
+   "hi": -0.11858964383324776,
+   "n": 1310,
+   "p": 0.007,
+   "section": "name-type",
+   "bins": 11
+  },
+  {
+   "quantity": "W_P0 [target, given_first]",
+   "estimate": 1.2519181291887334,
+   "lo": 0.9332965101770967,
+   "hi": 1.5646724937915786,
+   "n": 233,
+   "p": 0.0005,
+   "section": "name-type"
+  },
+  {
+   "quantity": "W_PS [target, given_first]",
+   "estimate": 1.8501731255796856,
+   "lo": 1.3133133560968897,
+   "hi": 2.4490457017887213,
+   "n": 233,
+   "p": 0.0005,
+   "section": "name-type"
+  },
+  {
+   "quantity": "W_P0 [control, given_first]",
+   "estimate": 0.37239845134425403,
+   "lo": 0.12871188451217644,
+   "hi": 0.5994409321323688,
+   "n": 294,
+   "p": 0.002,
+   "section": "name-type"
+  },
+  {
+   "quantity": "W_PS [control, given_first]",
+   "estimate": 0.5825916541616829,
+   "lo": 0.1238812528027749,
+   "hi": 1.0355885265562879,
+   "n": 294,
+   "p": 0.012,
+   "section": "name-type"
+  },
+  {
+   "quantity": "TC[W_P0] within given_first",
+   "estimate": 0.9159891779991873,
+   "lo": 0.3486372619223158,
+   "hi": 1.4467363774221538,
+   "n": 527,
+   "p": 0.0005324813631522897,
+   "section": "name-type",
+   "bins": 11
+  }
+ ],
+ "ranks": [
+  {
+   "position": "P0 (first author first token)",
+   "group": "target",
+   "n": 921,
+   "median": 11.0,
+   "share_rank1": 0.0738327904451683,
+   "share_le10": 0.4799131378935939,
+   "mean_log10": 1.1312282105486335
+  },
+  {
+   "position": "P0 (first author first token)",
+   "group": "control",
+   "n": 921,
+   "median": 16.0,
+   "share_rank1": 0.06297502714440825,
+   "share_le10": 0.38979370249728557,
+   "mean_log10": 1.320028191887275
+  },
+  {
+   "position": "PS (surname first token)",
+   "group": "target",
+   "n": 921,
+   "median": 32.0,
+   "share_rank1": 0.1270358306188925,
+   "share_le10": 0.3268186753528773,
+   "mean_log10": 1.5359018697228677
+  },
+  {
+   "position": "PS (surname first token)",
+   "group": "control",
+   "n": 921,
+   "median": 98.0,
+   "share_rank1": 0.05754614549402823,
+   "share_le10": 0.20412595005428882,
+   "mean_log10": 1.9396323604492305
+  }
+ ],
+ "cmp32": {
+  "n_matched": 1842,
+  "spearman_log10rank_true_P0_14B_vs_32B": 0.8670748716791419,
+  "spearman_W_P0_14B_vs_32B": 0.6046910737722202,
+  "32B_rank_true_P0_target": {
+   "median": 12.0,
+   "share_rank1": 0.08034744842562432,
+   "share_le10": 0.4733984799131379
+  },
+  "32B_rank_true_P0_control": {
+   "median": 15.0,
+   "share_rank1": 0.06188925081433225,
+   "share_le10": 0.39087947882736157
+  },
+  "spearman_log10rank_true_PS_14B_vs_32B": 0.891425928097562,
+  "spearman_W_PS_14B_vs_32B": 0.6199378994256229,
+  "32B_rank_true_PS_target": {
+   "median": 26.0,
+   "share_rank1": 0.16503800217155265,
+   "share_le10": 0.36373507057546145
+  },
+  "32B_rank_true_PS_control": {
+   "median": 96.0,
+   "share_rank1": 0.06948968512486428,
+   "share_le10": 0.21064060803474485
+  }
+ },
+ "published_32B": {
+  "a40": [
+   {
+    "test": "T1",
+    "estimate": 2.1626135489739653,
+    "ci95": [
+     1.674268600484256,
+     2.666133800594433
+    ],
+    "holm_ci": [
+     1.5742931777817086,
+     2.759651725351596
+    ],
+    "verdict": "supported"
+   },
+   {
+    "test": "T2",
+    "estimate": 0.07183771623493125,
+    "ci95": [
+     -0.24653023089534085,
+     0.38731183338077907
+    ],
+    "holm_ci": [
+     -0.30046041060424017,
+     0.44357675066170543
+    ],
+    "verdict": "no title-specific push at P0 (bounded)"
+   },
+   {
+    "test": "T3",
+    "estimate": 0.03131180699420737,
+    "ci95": [
+     0.008715545332205843,
+     0.055346111907438746
+    ],
+    "holm_ci": [
+     0.008715545332205843,
+     0.055346111907438746
+    ],
+    "verdict": "supported"
+   }
+  ],
+  "a40_secondary": {
+   "W_P0 fixed [target]": [
+    0.07183771623493125,
+    -0.24653023089534085,
+    0.38731183338077907
+   ],
+   "W_PS fixed [target]": [
+    2.234451265208896,
+    1.7765208080899264,
+    2.7134776046559486
+   ],
+   "W_PS \u2212 W_P0 fixed [target]": [
+    2.1626135489739653,
+    1.674268600484256,
+    2.666133800594433
+   ],
+   "W_P0 fixed [control]": [
+    0.1577195573435085,
+    -0.12916571451751588,
+    0.4384853361123677
+   ],
+   "W_PS fixed [control]": [
+    0.7893087698677949,
+    0.34280760818946854,
+    1.216886228057009
+   ],
+   "W_PS \u2212 W_P0 fixed [control]": [
+    0.6315892125242865,
+    0.1821305433120436,
+    1.0562426024177196
+   ],
+   "W_P0 fixed [target, initial_first]": [
+    -0.14256483002735634,
+    -0.5011407590393047,
+    0.22779974259677285
+   ],
+   "W_PS fixed [target, initial_first]": [
+    2.3369571566516685,
+    1.7771776315945136,
+    2.9164155602956887
+   ],
+   "W_PS \u2212 W_P0 fixed [target, initial_first]": [
+    2.4795219866790252,
+    1.9465801643945957,
+    3.036437337546106
+   ],
+   "W_P0 fixed [target, given_first]": [
+    0.7266346818467826,
+    -0.04126631633349579,
+    1.3984333039070846
+   ],
+   "W_PS fixed [target, given_first]": [
+    1.921392731883671,
+    1.0939221169125832,
+    2.7368942002812147
+   ],
+   "W_PS \u2212 W_P0 fixed [target, given_first]": [
+    1.1947580500368888,
+    0.1298654601050566,
+    2.365087587821837
+   ]
+  },
+  "a41": [
+   {
+    "test": "U1",
+    "estimate": 1.5581268732359397,
+    "ci95": [
+     1.0815849009288168,
+     2.0330381494090113
+    ],
+    "holm_ci": [
+     0.977326643663558,
+     2.1258807619895412
+    ],
+    "verdict": "supported"
+   },
+   {
+    "test": "U2",
+    "estimate": 0.008102937477014648,
+    "ci95": [
+     -0.014127075121827015,
+     0.031021986300420554
+    ],
+    "holm_ci": [
+     -0.014127075121827015,
+     0.031021986300420554
+    ],
+    "verdict": "not supported (inconclusive)"
+   },
+   {
+    "test": "U3",
+    "estimate": -0.06699143083866858,
+    "ci95": [
+     -0.4076928939558166,
+     0.26161615041313324
+    ],
+    "holm_ci": [
+     -0.4402933297353129,
+     0.3211715203892729
+    ],
+    "verdict": "the P0 push does not differ by recognition (bounded)"
+   }
+  ],
+  "a41_secondary": {
+   "W_P0 [target]": [
+    0.24593033693987632,
+    0.06751400350253002,
+    0.4423602272239606
+   ],
+   "W_PS [target]": [
+    2.460357897866399,
+    2.1998137589573736,
+    2.7362139005536212
+   ],
+   "W_PS \u2212 W_P0 [target]": [
+    2.2144275609265227,
+    1.914824470247633,
+    2.509413994539693
+   ],
+   "W_P0 [control]": [
+    0.16917666937356188,
+    0.004689167783207115,
+    0.33187511860900654
+   ],
+   "W_PS [control]": [
+    0.9727523260621649,
+    0.7529198896894989,
+    1.1886089021363861
+   ],
+   "W_PS \u2212 W_P0 [control]": [
+    0.8035756566886031,
+    0.5560904077428489,
+    1.0512535659692916
+   ],
+   "W_P0 [target, initial_first]": [
+    -0.13967828752118766,
+    -0.3526980853735054,
+    0.0766102773303278
+   ],
+   "W_PS [target, initial_first]": [
+    2.456280990797811,
+    2.153149899922748,
+    2.760776420453879
+   ],
+   "W_PS \u2212 W_P0 [target, initial_first]": [
+    2.5959592783189986,
+    2.244698368209401,
+    2.9437348136952037
+   ],
+   "W_P0 [control, initial_first]": [
+    0.014401064893834279,
+    -0.18554579105105407,
+    0.21740294215338382
+   ],
+   "W_PS [control, initial_first]": [
+    0.8968049033689264,
+    0.6516223759975794,
+    1.1516798876936525
+   ],
+   "W_PS \u2212 W_P0 [control, initial_first]": [
+    0.882403838475092,
+    0.6032289231931524,
+    1.1810970287819884
+   ],
+   "W_P0 [target, given_first]": [
+    1.3845515113141764,
+    0.9996470497549094,
+    1.7853037947563397
+   ],
+   "W_PS [target, given_first]": [
+    2.4723961470646327,
+    1.9329548916586068,
+    3.0457258442720687
+   ],
+   "W_PS \u2212 W_P0 [target, given_first]": [
+    1.087844635750456,
+    0.5101821794758689,
+    1.6915982074777798
+   ],
+   "W_P0 [control, given_first]": [
+    0.46995625941973695,
+    0.15911204559806622,
+    0.7638619583646351
+   ],
+   "W_PS [control, given_first]": [
+    1.1335826914852691,
+    0.7007907264475173,
+    1.57959690839411
+   ],
+   "W_PS \u2212 W_P0 [control, given_first]": [
+    0.6636264320655323,
+    0.2094833908987695,
+    1.1509779895315095
+   ]
+  }
+ }
+}

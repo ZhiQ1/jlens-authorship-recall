@@ -1,6 +1,6 @@
 # jlens-authorship-recall — does Qwen3-32B "know" a paper's authors, and where does the answer get lost?
 
-**Last updated: 2026-12-03 (deck v80).** Repository layout tidied on 2026-12-03 (old README backups and superseded reports moved to [`archive/`](archive/); nothing deleted).
+**Last updated: 2026-12-06 (deck v81).** Repository layout tidied on 2026-12-03 (old README backups and superseded reports moved to [`archive/`](archive/); nothing deleted).
 
 ## The answer so far
 
@@ -11,6 +11,11 @@
   - *Locked (addendum 39):* once the surname is given, the title makes the first token easier to guess; surname-first answer formats do not help.
   - *Exploratory:* given the true first token, the true surname follows 17 % of the time (control 3 %); a two-stage relay (L52–56 prepare, L57–61 MLPs turn it into the surname) is general, not recognition-specific.
   - So: the model fails to say the name at a gate that is the same for every paper, not because recognition is suppressed.
+- **Follow-ups (2026-12-04/06, exploratory — reading rules written before data, not pre-registered):**
+  - the silence belongs to the first answer slot: even a surname placed first gets little push (+0.3 to +0.5 vs +1.5 when not first);
+  - what L52–56 hand to L57–61 is a meaning-based, author-level *key*, not the surname itself (same-meaning made-up title 0.71, same-author paper 0.93, same-topic 0.5; removing the surname direction from that write leaves the later push intact);
+  - searching the first token recovers about 4× more true first authors (1.8 % → 7.3 % among the best 5), still a minority;
+  - both locked results replicate on Qwen3-14B (same model family, smaller effects).
 - **Earlier results (2026-12-02):**
   - the late MLPs use the title's meaning as the key: a same-meaning made-up title gets about 74 % of the true title's contribution;
   - what they add carries author-level information: another paper by the same first author transfers clearly more than a same-topic paper.
@@ -25,11 +30,11 @@ Evidence strength is labelled throughout: *locked* = pre-registered confirmatory
 
 | Item | Current version | Link |
 |---|---|---|
-| **Stage 1–13 deck (HTML, 210 slides; summary chapter = slides 133–178, organised by the model's internal mechanism; gap ① / ② on slides 160–165; first-token gate on slides 166–174; open puzzles on slide 210)** | **v80** (2026-12-03) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
-| Main PPT (pptx, 218 slides; same order as the HTML deck) | v23e (on the cluster; download page still carries v23c) | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
-| Main speaker script (210 pages, EN/ZH) | v75 (2026-12-03) | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
-| Leader deck (68 slides) | v17o | [preview](https://claude.ai/artifact/JwGbLB7mxszqDu1cTPWQdx) · download page |
-| Hypothesis → experiment → conclusion tree | updated 2026-12-03 (branches 6-G first-token gate, 6-H gaps ① / ②) | [tree doc](https://claude.ai/artifact/TAHNtUL42juc24YN7bCYoh) |
+| **Stage 1–13 deck (HTML, 218 slides; summary chapter organised by the model's internal mechanism; gap ① / ② on slides 160–165; first-token gate on slides 166–174; follow-ups on slides 175–180)** | **v81** (2026-12-06) | [claude.ai artifact](https://claude.ai/artifact/XcgK4YF2dYQxudWfhk8MsD) |
+| Main PPT (pptx, 226 slides; same order as the HTML deck) | v23f (on the cluster; download page still carries v23c) | [download page](https://claude.ai/artifact/5Tdt1mQa8xnPiqQEKvjzta) |
+| Main speaker script (218 pages, EN/ZH) | v76 (2026-12-06) | [script doc](https://claude.ai/artifact/RrbAADH9XQ8Pvi9cmoxa6S) · download page |
+| Leader deck (69 slides) | v17q (2026-12-06) | [preview](https://claude.ai/artifact/JwGbLB7mxszqDu1cTPWQdx) · download page |
+| Hypothesis → experiment → conclusion tree | updated 2026-12-06 (branch 6-G batch 14: follow-ups; 6-H gaps ① / ②) | [tree doc](https://claude.ai/artifact/TAHNtUL42juc24YN7bCYoh) |
 | Latest locked pre-registrations | addenda 39 (surname-first formats), 40 (first-token vs surname write-out) and 41 (recognised vs citation-matched) + deviation notes D39-1, D40-1, D41-1; earlier addenda 35–38 (gaps ① / ②); addendum 34 locked, not yet run | `experiment_files/391_groups/config/` |
 
 All links are private claude.ai artifacts; ask the owner for access.
