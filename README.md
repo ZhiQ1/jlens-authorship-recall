@@ -1,6 +1,8 @@
 # jlens-authorship-recall — does Qwen3-32B "know" a paper's authors, and where does the answer get lost?
 
-**Last updated: 2026-12-06 (deck v81).** Repository layout tidied on 2026-12-03 (old README backups and superseded reports moved to [`archive/`](archive/); nothing deleted).
+Large language models often recognise a scientific paper (they pick its true author list in a multiple-choice test) yet cannot write its authors when asked openly. This repository traces where that answer gets lost inside Qwen3-32B, using 9,108 papers, layer-wise readouts (logit lens and Jacobian lens), activation patching, attention knockout, component ablation and linear probes, with the main claims tested under locked pre-registrations.
+
+Short answer: the model reads the title early (mainly L40–L50) but writes the author late (L57–L61), and recall fails at the very first token of the name — a gate that is the same for every paper, not a suppression of what the model recognises.
 
 ## The answer so far
 
